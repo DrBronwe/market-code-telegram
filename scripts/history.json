@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-10-20",
-    "headline": "JPMorgan Sees Bitcoin Topping Stocks, Bonds, and Gold",
-    "image_subject": "Plain gold bars with blank unmarked surfaces, a digital portfolio tablet displaying financial return charts, and a single sideways-pointing arrow indicating mixed market conditions.",
-    "link": "http://videos.coindesk.com/previews/LkpX3BlB?.tsrc=rss",
-    "alert": true
-  },
-  {
     "date": "2026-10-21",
     "headline": "Gold Slides Toward $4,110 on Fed Tightening and Geopolitical Uncertainty",
     "image_subject": "Plain gold bars with blank unmarked surfaces, a diplomatic summit conference table with formal podium microphones, and a single downward-pointing arrow indicating declining market value.",
@@ -837,6 +830,13 @@
     "headline": "CNBC Trader Sees Buying Opportunity as Gold Struggles in 2026",
     "image_subject": "Plain gold bars with blank unmarked surfaces, the Federal Reserve building facade alongside a single horizontal sideways-pointing arrow indicating mixed market conditions.",
     "link": "https://247wallst.com/investing/2026/11/30/gold-is-one-of-the-worst-performing-major-assets-of-2026-one-cnbc-trader-says-now-is-the-time-to-buy-it/?.tsrc=rss",
+    "alert": true
+  },
+  {
+    "date": "2026-12-01",
+    "headline": "Bank of Japan Flags Inflation Risks, Stoking Rate Hike Bets",
+    "image_subject": "Plain gold bars with blank unmarked surfaces, the Bank of Japan building facade alongside a single horizontal sideways-pointing arrow indicating mixed market conditions.",
+    "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
     "alert": true
   }
 ]
