@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-10-21",
-    "headline": "Gold ETFs Eye Momentum Amid Fed Rate Hike and Oil Risks",
-    "image_subject": "Plain gold bars with blank unmarked surfaces, global stock exchange computer monitors displaying financial exchange charts, and a single upward-pointing arrow indicating rising market value.",
-    "link": "https://finance.yahoo.com/markets/commodities/articles/gold-etfs-watch-amid-fed-142100738.html?.tsrc=rss",
-    "alert": true
-  },
-  {
-    "date": "2026-10-21",
     "headline": "Russia Signals Readiness for Ukraine Peace Talks Involving US",
     "image_subject": "Plain gold bars with blank unmarked surfaces, a grand classical palace facade representing St Petersburg beside formal diplomatic negotiation documents, and a single downward-pointing arrow indicating declining safe-haven demand.",
     "link": "https://www.bbc.co.uk/news/articles/cq3djn5nxx12o?at_medium=RSS&at_campaign=rss",
@@ -837,6 +830,13 @@
     "headline": "Gold Steadies as Strong Jobs Data Sustain Fed Hike Bets",
     "image_subject": "Plain gold bars with blank unmarked surfaces, the Federal Reserve building facade alongside a single sideways-pointing arrow indicating mixed market conditions.",
     "link": "https://finance.yahoo.com/markets/commodities/articles/gold-extends-losses-strong-u-032045550.html?.tsrc=rss",
+    "alert": true
+  },
+  {
+    "date": "2026-12-02",
+    "headline": "Euro Zone Inflation Eases From Three-Year High Despite Hike Risks",
+    "image_subject": "Plain gold bars with blank unmarked surfaces beside the European Central Bank building facade and an oil drilling rig, accompanied by a single horizontal sideways-pointing arrow indicating mixed market conditions.",
+    "link": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
     "alert": true
   }
 ]
