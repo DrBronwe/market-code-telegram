@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-10-22",
-    "headline": "US Orders Saudi Diplomat Evacuation as Middle East Attacks Escalate",
-    "image_subject": "Plain gold bars with blank unmarked surfaces, an airport control tower beside an industrial fuel storage tank, and a single upward-pointing arrow indicating safe-haven demand.",
-    "link": "https://www.bbc.co.uk/news/articles/c6x2vpk93770o?at_medium=RSS&at_campaign=rss",
-    "alert": true
-  },
-  {
-    "date": "2026-10-22",
     "headline": "Gold Retreats Toward $4,090 as Middle East Inflation Risks Rise",
     "image_subject": "Plain gold bars with blank unmarked surfaces beside an electronic financial exchange ticker display showing currency and metal symbols, accompanied by a single downward-pointing arrow representing falling prices.",
     "link": "https://finance.yahoo.com/markets/commodities/articles/gold-falls-near-4-115-013120980.html?.tsrc=rss",
@@ -838,5 +831,12 @@
     "image_subject": "Plain gold bars with blank unmarked surfaces beside the Federal Reserve building facade and an employment report document, accompanied by a single horizontal sideways-pointing arrow indicating mixed market conditions.",
     "link": "https://www.marketwatch.com/story/the-fed-is-ready-to-raise-interest-rates-could-the-november-jobs-report-throw-a-curveball-ffc5e61f?mod=mw_rss_topstories",
     "alert": true
+  },
+  {
+    "date": "2026-12-03",
+    "headline": "Gold Jumps Almost 3% as Bitcoin Slides on Encryption Panic",
+    "image_subject": "Plain gold bars with blank unmarked surfaces beside a digital cryptocurrency token symbol and a single upward-pointing arrow indicating bullish market momentum",
+    "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
+    "alert": false
   }
 ]
