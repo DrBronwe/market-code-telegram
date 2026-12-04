@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-10-22",
-    "headline": "Gold Retreats Toward $4,090 as Middle East Inflation Risks Rise",
-    "image_subject": "Plain gold bars with blank unmarked surfaces beside an electronic financial exchange ticker display showing currency and metal symbols, accompanied by a single downward-pointing arrow representing falling prices.",
-    "link": "https://finance.yahoo.com/markets/commodities/articles/gold-falls-near-4-115-013120980.html?.tsrc=rss",
-    "alert": true
-  },
-  {
-    "date": "2026-10-22",
     "headline": "Mining Equities Tumble Following Broad Freedom Broker Downgrades",
     "image_subject": "Plain gold bars with blank unmarked surfaces, a stock exchange trading floor computer monitor displaying downward financial equity charts, and a single sideways-pointing arrow indicating mixed market conditions.",
     "link": "https://finance.yahoo.com/markets/stocks/articles/agnico-barrick-newmont-fall-following-152349756.html?.tsrc=rss",
@@ -838,5 +831,12 @@
     "image_subject": "Plain gold bars with blank unmarked surfaces beside a digital cryptocurrency token symbol and a single upward-pointing arrow indicating bullish market momentum",
     "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
     "alert": false
+  },
+  {
+    "date": "2026-12-04",
+    "headline": "Gold Falls 1.8% as Fed Rate Hike Bets Pressure Bullion",
+    "image_subject": "Plain gold bars with blank unmarked surfaces beside a heavy bank vault door and a single downward-pointing arrow indicating bearish market pressure.",
+    "link": "https://investorshub.advfn.com/market-news/article/41257/gold-falls-1-8-as-federal-reserve-rate-expectations-weigh-on-prices-despite-weekly-gains?.tsrc=rss",
+    "alert": true
   }
 ]
