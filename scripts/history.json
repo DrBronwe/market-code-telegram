@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-10-22",
-    "headline": "US Jobless Claims Fall to 194,000, Near Multi-Decade Lows",
-    "image_subject": "Plain gold bars with blank unmarked surfaces beside a stack of US dollar banknotes and an official employment records binder, with a single downward-pointing arrow indicating bearish pressure.",
-    "link": "https://www.cnbc.com/2026/10/22/jobless-claims-record-low-weekly.html",
-    "alert": true
-  },
-  {
     "date": "2026-10-23",
     "headline": "Gold Drops to Three-Month Low on Lingering Rate Fears",
     "image_subject": "Plain gold bars with blank unmarked surfaces beside an offshore oil drilling rig platform and industrial pipelines, accompanied by a single downward-pointing arrow indicating declining market value.",
@@ -838,5 +831,12 @@
     "image_subject": "Plain gold bars with blank unmarked surfaces beside the Reserve Bank of India building facade and a rupee currency symbol, accompanied by a single horizontal sideways-pointing arrow indicating mixed market conditions.",
     "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
     "alert": false
+  },
+  {
+    "date": "2026-12-04",
+    "headline": "Treasury Yields Decline as Stock Selloff Tightens Financial Conditions",
+    "image_subject": "Plain gold bars with blank unmarked surfaces beside a United States Treasury bond document and an exchange trading board, accompanied by a single upward-pointing arrow indicating bullish market momentum.",
+    "link": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
+    "alert": true
   }
 ]
