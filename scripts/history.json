@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-10-22",
-    "headline": "Mining Equities Tumble Following Broad Freedom Broker Downgrades",
-    "image_subject": "Plain gold bars with blank unmarked surfaces, a stock exchange trading floor computer monitor displaying downward financial equity charts, and a single sideways-pointing arrow indicating mixed market conditions.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/agnico-barrick-newmont-fall-following-152349756.html?.tsrc=rss",
-    "alert": false
-  },
-  {
-    "date": "2026-10-22",
     "headline": "RBC Flags Margin Squeeze for Gold Shares Ahead of Results",
     "image_subject": "Plain gold bars with blank unmarked surfaces, an industrial mining company corporate skyscraper building with financial charts, and a single sideways-pointing arrow indicating mixed market conditions.",
     "link": "https://www.proactiveinvestors.com/companies/news/1100553/rbc-flags-downside-risks-for-gold-shares-ahead-of-quarterly-results-1100553.html?.tsrc=rss",
@@ -837,6 +830,13 @@
     "headline": "Gold Falls 1.8% as Fed Rate Hike Bets Pressure Bullion",
     "image_subject": "Plain gold bars with blank unmarked surfaces beside a heavy bank vault door and a single downward-pointing arrow indicating bearish market pressure.",
     "link": "https://investorshub.advfn.com/market-news/article/41257/gold-falls-1-8-as-federal-reserve-rate-expectations-weigh-on-prices-despite-weekly-gains?.tsrc=rss",
+    "alert": true
+  },
+  {
+    "date": "2026-12-04",
+    "headline": "US Jobs Fall 6,000 as Rate Hike Bets Persist",
+    "image_subject": "Plain gold bars with blank unmarked surfaces beside a United States map outline and a brass balance scale, accompanied by a single horizontal sideways-pointing arrow indicating mixed market conditions.",
+    "link": "https://beincrypto.com/fed-rate-hike-bets-jobs-report-bitcoin/?.tsrc=rss",
     "alert": true
   }
 ]
