@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-10-23",
-    "headline": "Gold Falls Below $4,000 Following Equity Market Slump",
-    "image_subject": "Plain gold bars with blank unmarked surfaces, a digital electronic financial exchange stock market chart display showing a declining Nasdaq graph, and a single downward-pointing arrow indicating bearish market value.",
-    "link": "https://beincrypto.com/gold-price-below-4000-tech-selloff/?.tsrc=rss",
-    "alert": true
-  },
-  {
-    "date": "2026-10-23",
     "headline": "Gold Slides Toward $4,000 as Haven Demand Weakens",
     "image_subject": "Plain gold bars with blank unmarked surfaces, an open neoclassical central bank vault door revealing stacks of sovereign government debt certificates, and a single downward-pointing arrow indicating bearish market conditions.",
     "link": "https://247wallst.com/investing/2026/10/23/gold-is-sliding-back-toward-4000-as-the-haven-trade-breaks/?.tsrc=rss",
@@ -837,6 +830,13 @@
     "headline": "Gold Prices Retreat From Peak As Fed Tightening Fears Grow",
     "image_subject": "Plain gold bars with blank unmarked surfaces beside the Federal Reserve building facade and an employment report document, accompanied by a single downward-pointing arrow indicating bearish market pressure.",
     "link": "https://finance.yahoo.com/markets/commodities/articles/gold-rises-fourth-day-traders-011503119.html?.tsrc=rss",
+    "alert": true
+  },
+  {
+    "date": "2026-12-07",
+    "headline": "Poland Outpaces China in 2026 Gold Purchases Amid Sovereign Buying",
+    "image_subject": "Plain gold bars with blank unmarked surfaces positioned beside a large central bank vault gateway and an upward-pointing arrow indicating bullish market momentum",
+    "link": "https://www.intellinews.com/poland-outbuys-china-for-gold-in-2026-as-russia-and-turkey-sell/?.tsrc=rss",
     "alert": true
   }
 ]
