@@ -1,5 +1,16 @@
 [
   {
+    "slug": "2026-12-08-northern-star-rejects-gold-fields-multi-billion-takeover-bid",
+    "date": "2026-12-08",
+    "headline": "Northern Star Rejects Gold Fields' Multi-Billion Takeover Bid",
+    "teaser": "Northern Star Resources rejected a sweetened multi-billion takeover proposal from Gold Fields, stating the revised offer undervalued its assets. The corporate move highlights ongoing major asset valuations across the gold mining sector.",
+    "headline_km": "Northern Star បដិសេធសំណើទិញយកតម្លៃរាប់ពាន់លានដុល្លារពី Gold Fields",
+    "teaser_km": "ក្រុមហ៊ុន Northern Star Resources បានបដិសេធសំណើទិញយកតម្លៃរាប់ពាន់លានដុល្លារដែលបានកែសម្រួលពី Gold Fields ដោយសារសំណើនោះវាយតម្លៃទ្រព្យសកម្មទាបជាងការពិត។ ការណ៍នេះបង្ហាញពីការវាយតម្លៃទ្រព្យសកម្មសំខាន់ៗនៅក្នុងវិស័យឧស្សាហកម្មជីកយករ៉ែមាស។",
+    "impact": "neutral",
+    "source_name": "Yahoo! Finance: GC=F News",
+    "source_url": "https://finance.yahoo.com/markets/stocks/articles/northern-star-rejects-gold-fields-020538742.html?.tsrc=rss"
+  },
+  {
     "slug": "2026-12-08-gold-prices-mixed-ahead-of-federal-reserve-policy-meeting",
     "date": "2026-12-08",
     "headline": "Gold Prices Mixed Ahead of Federal Reserve Policy Meeting",
@@ -2178,13 +2189,5 @@
     "teaser": "The Federal Reserve finalized updates to its stress tests aimed at improving transparency and reducing capital requirement volatility.",
     "source_name": "FRB: Press Release - All Releases",
     "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260930a.htm"
-  },
-  {
-    "slug": "2026-10-01-fed-official-flags-persistently-high-inflation-amid-strong-labor",
-    "date": "2026-10-01",
-    "headline": "Fed Official Flags Persistently High Inflation Amid Strong Labor",
-    "teaser": "Federal Reserve official Neel Kashkari noted that inflation remains elevated despite softer PCE data. Meanwhile, the broader labor market continues to show solid performance.",
-    "source_name": "Finance",
-    "source_url": "https://www.cnbc.com/2026/09/30/watch-minneapolis-fed-president-neel-kashkari.html"
   }
 ]

@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-10-23",
-    "headline": "WTI Crude Hits $117 as Geopolitical Strains Lift Energy",
-    "image_subject": "Plain gold bars with blank unmarked surfaces, a large industrial crude oil storage tanker terminal with interconnected steel distribution pipes, and a single sideways-pointing arrow representing mixed market conditions.",
-    "link": "https://www.fool.com/coverage/stock-market-today/2026/10/23/stock-market-midday-oct-23-energy-surges-on-oil-price-spike-cybersecurity-stocks-gain/?.tsrc=rss",
-    "alert": true
-  },
-  {
-    "date": "2026-10-23",
     "headline": "Gold Slides Toward $4,000 as Inflation Hedge Status Fades",
     "image_subject": "Plain gold bars with blank unmarked surfaces beside a digital financial exchange chart showing declining curves and an industrial oil drilling rig, with a single downward-pointing arrow representing falling prices.",
     "link": "https://finance.yahoo.com/m/8d9719a0-cc1d-37d7-acb7-d258f4d2d0fc/why-gold-is-losing-its-status.html?.tsrc=rss",
@@ -838,5 +831,12 @@
     "image_subject": "Plain gold bars with blank unmarked surfaces beside the Federal Reserve building facade and a single horizontal sideways-pointing arrow indicating mixed market conditions.",
     "link": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-mixed-investors-weigh-013418893.html?.tsrc=rss",
     "alert": true
+  },
+  {
+    "date": "2026-12-08",
+    "headline": "Northern Star Rejects Gold Fields' Multi-Billion Takeover Bid",
+    "image_subject": "Plain gold bars with blank unmarked surfaces beside a large mining corporation building facade and a golden mining machinery gear icon, accompanied by a single horizontal sideways-pointing arrow indicating mixed market conditions.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/northern-star-rejects-gold-fields-020538742.html?.tsrc=rss",
+    "alert": false
   }
 ]
