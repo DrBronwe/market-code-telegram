@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-10-23",
-    "headline": "Oil Climbs on Expected US Strikes on Iran and Elections",
-    "image_subject": "Plain gold bars with blank unmarked surfaces, an industrial oil drilling rig platform with flare stacks, and a single upward-pointing arrow indicating rising market value.",
-    "link": "https://www.marketwatch.com/story/oil-markets-are-on-edge-ahead-of-the-weekend-as-midterm-elections-near-and-fresh-u-s-strikes-on-iran-are-predicted-8c27e634?mod=mw_rss_topstories",
-    "alert": true
-  },
-  {
     "date": "2026-10-26",
     "headline": "Gold Steadies Near 3-Month Low Ahead of Fed Meeting",
     "image_subject": "Plain gold bars with blank unmarked surfaces, an industrial oil drilling rig platform with flare stacks, and a single sideways-pointing arrow indicating mixed market conditions.",
@@ -837,6 +830,13 @@
     "headline": "China Advances to Third-Largest Official Gold Reserves",
     "image_subject": "Plain gold bars with blank unmarked surfaces beside a large central bank vault gateway and a single upward-pointing arrow indicating bullish market momentum",
     "link": "https://www.intellinews.com/china-overtakes-france-and-italy-in-gold-reserves/?.tsrc=rss",
+    "alert": true
+  },
+  {
+    "date": "2026-12-08",
+    "headline": "Fed Survey Signals Potential Spring Rate Hike on Inflation Worries",
+    "image_subject": "Plain gold bars with blank unmarked surfaces positioned beside a desk calendar and a statistical survey document, accompanied by a single downward-pointing arrow indicating bearish market pressure.",
+    "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
     "alert": true
   }
 ]

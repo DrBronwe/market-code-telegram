@@ -1,5 +1,16 @@
 [
   {
+    "slug": "2026-12-08-fed-survey-signals-potential-spring-rate-hike-on-inflation-worries",
+    "date": "2026-12-08",
+    "headline": "Fed Survey Signals Potential Spring Rate Hike on Inflation Worries",
+    "teaser": "A survey indicates Federal Reserve officials may follow a December rate increase with another hike by spring. Rising interest rate expectations typically lift the US dollar and weigh on gold.",
+    "headline_km": "ការស្ទង់មតិ Fed បង្ហាញសញ្ញាដំឡើងអត្រាការប្រាក់នៅរដូវផ្ការីកដោយសារបារម្ភពីអតិផរណា",
+    "teaser_km": "ការស្ទង់មតិមួយបង្ហាញថា Fed អាចនឹងដំឡើងអត្រាការប្រាក់បន្ថែមទៀតនៅរដូវផ្ការីក បន្ទាប់ពីការដំឡើងនៅខែធ្នូ។ ការរំពឹងទុកលើការដំឡើងអត្រាការប្រាក់ជាទូទៅជួយពង្រឹងដុល្លារអាមេរិក និងដាក់សម្ពាធលើមាស។",
+    "impact": "bearish",
+    "source_name": "Economy",
+    "source_url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html"
+  },
+  {
     "slug": "2026-12-08-china-advances-to-third-largest-official-gold-reserves",
     "date": "2026-12-08",
     "headline": "China Advances to Third-Largest Official Gold Reserves",
@@ -2184,13 +2195,5 @@
     "teaser": "Gold prices remained steady following a 6 percent September slide as softer U.S. inflation data tempered Federal Reserve rate hike expectations. This dynamic highlights the ongoing tension between moderating inflation figures and elevated Treasury yields for bullion traders.",
     "source_name": "Yahoo! Finance: GC=F News",
     "source_url": "https://finance.yahoo.com/markets/commodities/articles/gold-little-changed-6-september-014800503.html?.tsrc=rss"
-  },
-  {
-    "slug": "2026-10-01-china-warns-europe-over-potential-business-restrictions",
-    "date": "2026-10-01",
-    "headline": "China Warns Europe Over Potential Business Restrictions",
-    "teaser": "Beijing signals firm retaliation if the European Union places curbs on Chinese businesses or products. Market participants monitor potential trade tensions closely.",
-    "source_name": "Finance",
-    "source_url": "https://www.cnbc.com/2026/09/30/china-warns-europe-increases-trade-pressure.html"
   }
 ]
