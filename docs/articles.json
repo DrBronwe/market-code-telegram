@@ -1,5 +1,16 @@
 [
   {
+    "slug": "2026-12-08-looming-fed-rate-hike-points-to-complicated-policy-path",
+    "date": "2026-12-08",
+    "headline": "Looming Fed Rate Hike Points to Complicated Policy Path",
+    "teaser": "The Federal Reserve approaches an impending interest rate hike, though subsequent monetary decisions are expected to be far more difficult. Anticipation of higher borrowing costs supports the US dollar and poses headwinds for non-yielding gold.",
+    "headline_km": "ការដំឡើងអត្រាការប្រាក់របស់ Fed បង្ហាញពីមាគ៌ាគោលនយោបាយដ៏ស្មុគស្មាញ",
+    "teaser_km": "ធនាគារកណ្តាល Fed កំពុងឈានទៅរកការដំឡើងអត្រាការប្រាក់ ប៉ុន្តែការសម្រេចចិត្តបន្ទាប់ពីនេះនឹងកាន់តែលំបាក។ ការរំពឹងទុកលើការកើនឡើងថ្លៃដើមកម្ចីនេះជួយគាំទ្រដុល្លារអាមេរិក និងដាក់សម្ពាធលើមាស។",
+    "impact": "bearish",
+    "source_name": "Finance",
+    "source_url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html"
+  },
+  {
     "slug": "2026-12-08-fed-survey-signals-potential-spring-rate-hike-on-inflation-worries",
     "date": "2026-12-08",
     "headline": "Fed Survey Signals Potential Spring Rate Hike on Inflation Worries",
@@ -2187,13 +2198,5 @@
     "impact": "mixed",
     "source_name": "Yahoo! Finance: GC=F News",
     "source_url": "https://finance.yahoo.com/markets/commodities/articles/gold-steady-softer-inflation-data-000816044.html?.tsrc=rss"
-  },
-  {
-    "slug": "2026-10-01-gold-holds-steady-after-september-slide-amid-fed-rate-bets",
-    "date": "2026-10-01",
-    "headline": "Gold Holds Steady After September Slide Amid Fed Rate Bets",
-    "teaser": "Gold prices remained steady following a 6 percent September slide as softer U.S. inflation data tempered Federal Reserve rate hike expectations. This dynamic highlights the ongoing tension between moderating inflation figures and elevated Treasury yields for bullion traders.",
-    "source_name": "Yahoo! Finance: GC=F News",
-    "source_url": "https://finance.yahoo.com/markets/commodities/articles/gold-little-changed-6-september-014800503.html?.tsrc=rss"
   }
 ]

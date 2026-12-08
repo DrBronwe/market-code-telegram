@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-10-26",
-    "headline": "Gold Steadies Near 3-Month Low Ahead of Fed Meeting",
-    "image_subject": "Plain gold bars with blank unmarked surfaces, an industrial oil drilling rig platform with flare stacks, and a single sideways-pointing arrow indicating mixed market conditions.",
-    "link": "https://finance.yahoo.com/markets/commodities/articles/gold-steadies-near-3-mth-033045255.html?.tsrc=rss",
-    "alert": true
-  },
-  {
-    "date": "2026-10-26",
     "headline": "Bitcoin and Gold Rank as Worst Major Assets in 2026",
     "image_subject": "Plain gold bars with blank unmarked surfaces, a digital bitcoin cryptocurrency token symbol alongside a Federal Reserve building facade, and a single sideways-pointing arrow indicating mixed market conditions.",
     "link": "https://beincrypto.com/bitcoin-gold-worst-assets-2026/?.tsrc=rss",
@@ -837,6 +830,13 @@
     "headline": "Fed Survey Signals Potential Spring Rate Hike on Inflation Worries",
     "image_subject": "Plain gold bars with blank unmarked surfaces positioned beside a desk calendar and a statistical survey document, accompanied by a single downward-pointing arrow indicating bearish market pressure.",
     "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+    "alert": true
+  },
+  {
+    "date": "2026-12-08",
+    "headline": "Looming Fed Rate Hike Points to Complicated Policy Path",
+    "image_subject": "Plain gold bars with blank unmarked surfaces beside a central bank press conference podium with microphones and a downward-pointing arrow indicating bearish market pressure",
+    "link": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
     "alert": true
   }
 ]
