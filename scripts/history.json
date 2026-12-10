@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-10-27",
-    "headline": "Gold Holds Near $4,000 Ahead of Fed Decision",
-    "image_subject": "Plain gold bars with blank unmarked surfaces, the Federal Reserve building facade, and a single sideways-pointing arrow indicating neutral market conditions.",
-    "link": "https://finance.yahoo.com/markets/commodities/articles/gold-steadies-near-4-000-235524054.html?.tsrc=rss",
-    "alert": true
-  },
-  {
-    "date": "2026-10-27",
     "headline": "CNBC Survey Shows 93% Expect Fed Pause This Week",
     "image_subject": "Plain gold bars with blank unmarked surfaces beside the Federal Reserve building facade, accompanied by a single sideways-pointing arrow indicating neutral market conditions.",
     "link": "https://www.cnbc.com/2026/10/27/federal-reserve-rate-hike-timing-expectations.html",
@@ -837,6 +830,13 @@
     "headline": "Houthi Strike on Riyadh Skyscraper Sparks Safe-Haven Demand",
     "image_subject": "Plain gold bars with blank unmarked surfaces beside a stylized damaged skyscraper tower and an outline of the Arabian Peninsula, accompanied by a single upward-pointing arrow indicating bullish market momentum.",
     "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+    "alert": true
+  },
+  {
+    "date": "2026-12-10",
+    "headline": "Federal Reserve Hikes Interest Rates and Signals Further Rises",
+    "image_subject": "Plain gold bars with blank unmarked surfaces beside the Federal Reserve building facade and an interest rate percentage chart, accompanied by a single downward-pointing arrow indicating bearish market pressure.",
+    "link": "https://www.marketwatch.com/story/planning-to-pay-off-debt-and-save-more-in-2027-why-wednesdays-fed-decision-is-critical-for-your-financial-resolutions-76e94eb6?mod=mw_rss_topstories",
     "alert": true
   }
 ]
