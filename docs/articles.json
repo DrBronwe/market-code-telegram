@@ -1,5 +1,16 @@
 [
   {
+    "slug": "2026-12-10-gold-steady-as-falling-yields-offset-fed-hike-signals",
+    "date": "2026-12-10",
+    "headline": "Gold Steady as Falling Yields Offset Fed Hike Signals",
+    "teaser": "Gold prices traded mixed on Wednesday as traders weighed future Federal Reserve interest-rate signals against retreating Treasury yields. This tug-of-war across yields and central bank expectations leaves bullion searching for direction ahead of upcoming consumer price data.",
+    "headline_km": "តម្លៃមាសប្រែប្រួលចម្រុះ ខណៈទិន្នផលសញ្ញាបណ្ណធ្លាក់ចុះទប់ទល់នឹងសញ្ញាដំឡើងការប្រាក់របស់ Fed",
+    "teaser_km": "តម្លៃមាសបានប្រែប្រួលចម្រុះកាលពីថ្ងៃពុធ ខណៈអ្នកវិនិយោគថ្លឹងថ្លែងរវាងសញ្ញានៃការដំឡើងអត្រាការប្រាក់បន្ថែមរបស់ Fed ជាមួយនឹងទិន្នផលសញ្ញាបណ្ណរតនាគារដែលកំពុងធ្លាក់ចុះ។ ការប្រកួតប្រជែងរវាងទិន្នផលសញ្ញាបណ្ណ និងការរំពឹងទុកលើធនាគារកណ្តាលនេះ ធ្វើឱ្យមាសបន្តស្វែងរកទិសដៅច្បាស់លាស់មុនពេលទិន្នន័យ CPI ចេញផ្សាយ។",
+    "impact": "mixed",
+    "source_name": "Yahoo! Finance: GC=F News",
+    "source_url": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-mixed-fed-signals-015912115.html?.tsrc=rss"
+  },
+  {
     "slug": "2026-12-10-fed-hikes-rates-despite-trump-pressure-sending-gold-lower",
     "date": "2026-12-10",
     "headline": "Fed Hikes Rates Despite Trump Pressure, Sending Gold Lower",
@@ -2187,16 +2198,5 @@
     "impact": "",
     "source_name": "Economic calendar (Forex Factory feed)",
     "source_url": "https://www.forexfactory.com/calendar"
-  },
-  {
-    "slug": "2026-10-01-kashkari-cites-sticky-inflation-despite-softer-pce-print",
-    "date": "2026-10-01",
-    "headline": "Kashkari Cites Sticky Inflation Despite Softer PCE Print",
-    "teaser": "Fed official Neel Kashkari noted that inflation remains too high despite softer PCE data. This persistent price pressure impacts rate expectations and shapes gold market dynamics.",
-    "headline_km": "Kashkari បញ្ជាក់ថាអតិផរណានៅតែខ្ពស់ទោះបីជាទិន្នន័យ PCE ធ្លាក់ចុះក៏ដោយ",
-    "teaser_km": "មន្ត្រី Fed លោក Neel Kashkari បានកត់សម្គាល់ថាអតិផរណានៅតែខ្ពស់ ទោះបីជាមានទិន្នន័យ PCE ទាបជាងការរំពឹងទុកក៏ដោយ។ សម្ពាធតម្លៃដែលនៅបន្តនេះប៉ះពាល់ដល់ការរំពឹងទុកអត្រាការប្រាក់ និងជ شكلដល់សក្ដានុពលទីផ្សារមាស។",
-    "impact": "mixed",
-    "source_name": "Finance",
-    "source_url": "https://www.cnbc.com/2026/09/30/watch-minneapolis-fed-president-neel-kashkari.html"
   }
 ]

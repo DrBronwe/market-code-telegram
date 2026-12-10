@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-10-26",
-    "headline": "Evolution Mining Reports Strong Quarterly Output And Cost Discipline",
-    "image_subject": "Plain gold bars with blank unmarked surfaces, an industrial mining corporate headquarters building with financial output data charts, and a single sideways-pointing arrow indicating mixed market conditions.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/operating-results-could-game-changer-160953606.html?.tsrc=rss",
-    "alert": false
-  },
-  {
     "date": "2026-10-27",
     "headline": "Gold Slips Near $4,010 Ahead of Fed Decision",
     "image_subject": "Plain gold bars with blank unmarked surfaces, the Federal Reserve building facade alongside an oil drilling rig, and a single downward-pointing arrow indicating bearish market value.",
@@ -837,6 +830,13 @@
     "headline": "Fed Hikes Rates Despite Trump Pressure, Sending Gold Lower",
     "image_subject": "Plain gold bars with blank unmarked surfaces positioned beside an imposing central bank marble column facade and an institutional pediment, accompanied by a single downward-pointing arrow indicating bearish market pressure.",
     "link": "https://beincrypto.com/fed-raises-rates-hikes-2027/?.tsrc=rss",
+    "alert": true
+  },
+  {
+    "date": "2026-12-10",
+    "headline": "Gold Steady as Falling Yields Offset Fed Hike Signals",
+    "image_subject": "Plain gold bars with blank unmarked surfaces beside a consumer price index clipboard chart and a stylized Treasury yield curve graphic, accompanied by a single horizontal sideways-pointing arrow indicating mixed market conditions.",
+    "link": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-mixed-fed-signals-015912115.html?.tsrc=rss",
     "alert": true
   }
 ]
