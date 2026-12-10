@@ -1,5 +1,16 @@
 [
   {
+    "slug": "2026-12-10-fed-hikes-rates-despite-trump-pressure-sending-gold-lower",
+    "date": "2026-12-10",
+    "headline": "Fed Hikes Rates Despite Trump Pressure, Sending Gold Lower",
+    "teaser": "The Federal Reserve raised interest rates despite Donald Trump's demands for a cut. The policy move immediately triggered a decline in gold as borrowing costs climbed.",
+    "headline_km": "Fed ដំឡើងអត្រាការប្រាក់ទោះបីជា Trump ទាមទារឱ្យបញ្ចុះ ធ្វើឱ្យមាសធ្លាក់ចុះ",
+    "teaser_km": "ធនាគារកណ្តាល Fed បានសម្រេចដំឡើងអត្រាការប្រាក់ ទោះបីជាមានការទាមទារពី Donald Trump ឱ្យកាត់បន្ថយក៏ដោយ។ ការសម្រេចចិត្តនេះបានធ្វើឱ្យតម្លៃមាសធ្លាក់ចុះយ៉ាងលឿន ដោយសារថ្លៃដើមខ្ចីប្រាក់កើនឡើង។",
+    "impact": "bearish",
+    "source_name": "Yahoo! Finance: GC=F News",
+    "source_url": "https://beincrypto.com/fed-raises-rates-hikes-2027/?.tsrc=rss"
+  },
+  {
     "slug": "2026-12-09-trump-demands-lowest-rates-as-fed-prepares-rate-hike",
     "date": "2026-12-09",
     "headline": "Trump Demands Lowest Rates as Fed Prepares Rate Hike",
@@ -2187,16 +2198,5 @@
     "impact": "mixed",
     "source_name": "Finance",
     "source_url": "https://www.cnbc.com/2026/09/30/watch-minneapolis-fed-president-neel-kashkari.html"
-  },
-  {
-    "slug": "2026-10-01-us-economic-data-highlights-inflation-and-labor-market-metrics",
-    "date": "2026-10-01",
-    "headline": "US Economic Data Highlights Inflation and Labor Market Metrics",
-    "teaser": "Recent economic releases detail consumer and producer price changes alongside labor market statistics for August 2026. These figures influence Federal Reserve policy expectations and subsequently impact gold trading dynamics.",
-    "headline_km": "ទិន្នន័យសេដ្ឋកិច្ចអាមេរិកបង្ហាញពីអត្រាអតិផរណា និងទីផ្សារការងារ",
-    "teaser_km": "ទិន្នន័យសេដ្ឋកិច្ចថ្មីៗបង្ហាញពីការផ្លាស់ប្តូរតម្លៃទំនិញ និងស្ថិតិទីផ្សារការងារសម្រាប់ខែសីហា ឆ្នាំ2026។ តួលេខទាំងនេះមានឥទ្ធិពលលើការរំពឹងទុកលើគោលនយោបាយរបស់ Fed និងជះឥទ្ធិពលដល់ការជួញដូរមាស។",
-    "impact": "bearish",
-    "source_name": "Major Economic Indicators Latest Numbers",
-    "source_url": "https://www.bls.gov/bls/"
   }
 ]
