@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-10-27",
-    "headline": "Gold Slips Near $4,010 Ahead of Fed Decision",
-    "image_subject": "Plain gold bars with blank unmarked surfaces, the Federal Reserve building facade alongside an oil drilling rig, and a single downward-pointing arrow indicating bearish market value.",
-    "link": "https://finance.yahoo.com/markets/commodities/articles/gold-slips-near-4-010-013656079.html?.tsrc=rss",
-    "alert": true
-  },
-  {
-    "date": "2026-10-27",
     "headline": "Gold Holds Near $4,000 Ahead of Fed Decision",
     "image_subject": "Plain gold bars with blank unmarked surfaces, the Federal Reserve building facade, and a single sideways-pointing arrow indicating neutral market conditions.",
     "link": "https://finance.yahoo.com/markets/commodities/articles/gold-steadies-near-4-000-235524054.html?.tsrc=rss",
@@ -837,6 +830,13 @@
     "headline": "Gold Steady as Falling Yields Offset Fed Hike Signals",
     "image_subject": "Plain gold bars with blank unmarked surfaces beside a consumer price index clipboard chart and a stylized Treasury yield curve graphic, accompanied by a single horizontal sideways-pointing arrow indicating mixed market conditions.",
     "link": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-mixed-fed-signals-015912115.html?.tsrc=rss",
+    "alert": true
+  },
+  {
+    "date": "2026-12-10",
+    "headline": "Houthi Strike on Riyadh Skyscraper Sparks Safe-Haven Demand",
+    "image_subject": "Plain gold bars with blank unmarked surfaces beside a stylized damaged skyscraper tower and an outline of the Arabian Peninsula, accompanied by a single upward-pointing arrow indicating bullish market momentum.",
+    "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
     "alert": true
   }
 ]
