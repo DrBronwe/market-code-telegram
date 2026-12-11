@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-10-27",
-    "headline": "Ukraine City Truce Begins as White House Secures Ceasefire",
-    "image_subject": "Plain gold bars with blank unmarked surfaces, a map of Eastern Europe featuring a localized ceasefire marker, and a single sideways-pointing arrow indicating mixed market conditions.",
-    "link": "https://www.bbc.co.uk/news/articles/ck20wjnv3w0jo?at_medium=RSS&at_campaign=rss",
-    "alert": false
-  },
-  {
     "date": "2026-10-28",
     "headline": "Bargain Buyers Defend Gold Above $4,000 Prior to PCE",
     "image_subject": "Plain gold bars with blank unmarked surfaces, an array of advanced artificial intelligence server racks within a modern data center, and a single sideways-pointing arrow indicating mixed market conditions.",
@@ -837,6 +830,13 @@
     "headline": "US Inflation Holds at 3.7% as Petrol Prices Ease",
     "image_subject": "Plain gold bars with blank unmarked surfaces beside a fuel dispenser nozzle and an electronic gauge display, accompanied by a single horizontal sideways-pointing arrow indicating mixed market conditions.",
     "link": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
+    "alert": true
+  },
+  {
+    "date": "2026-12-11",
+    "headline": "Oil Tumbles on Iran Peace Hopes, Pressuring Gold",
+    "image_subject": "Plain gold bars with blank unmarked surfaces beside an offshore oil drilling rig and an industrial pipeline valve, accompanied by a single downward-pointing arrow indicating bearish market pressure.",
+    "link": "https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories",
     "alert": true
   }
 ]
