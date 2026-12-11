@@ -1,5 +1,16 @@
 [
   {
+    "slug": "2026-12-11-us-inflation-holds-at-3-7-as-petrol-prices-ease",
+    "date": "2026-12-11",
+    "headline": "US Inflation Holds at 3.7% as Petrol Prices Ease",
+    "teaser": "United States inflation held steady at 3.7% in November as cheaper petrol prices provided slight relief. The persistent pace of consumer price pressures influences Federal Reserve interest rate expectations, shaping momentum across the US dollar and gold.",
+    "headline_km": "អតិផរណាអាមេរិកស្ថិតនៅ 3.7% ខណៈតម្លៃប្រេងសាំងធ្លាក់ចុះបន្តិច",
+    "teaser_km": "អតិផរណាប្រចាំឆ្នាំរបស់សហរដ្ឋអាមេរិកបានរក្សាស្ថិរភាពនៅត្រឹម 3.7% ក្នុងខែវិច្ឆិកា ដោយសារតម្លៃប្រេងសាំងធ្លាក់ចុះបានជួយសម្រាលសម្ពាធបន្តិចបន្តួច។ សម្ពាធថ្លៃទំនិញប្រើប្រាស់ដែលនៅតែបន្តនេះជះឥទ្ធិពលដល់ការរំពឹងទុកលើអត្រាការប្រាក់របស់ Fed និងទិសដៅនៃប្រាក់ដុល្លារអាមេរិកព្រមទាំងមាស។",
+    "impact": "mixed",
+    "source_name": "BBC News",
+    "source_url": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss"
+  },
+  {
     "slug": "2026-12-11-texas-buys-500-million-in-gold-for-rainy-day-fund",
     "date": "2026-12-11",
     "headline": "Texas Buys $500 Million in Gold for Rainy Day Fund",
@@ -2187,16 +2198,5 @@
     "impact": "mixed",
     "source_name": "Yahoo! Finance: GC=F News",
     "source_url": "https://finance.yahoo.com/m/20a103d7-a6a3-32e8-8d51-7814a99e08f4/interest-rates-may-be.html?.tsrc=rss"
-  },
-  {
-    "slug": "2026-10-02-bond-yields-retreat-as-buyers-return-to-treasury-market",
-    "date": "2026-10-02",
-    "headline": "Bond Yields Retreat as Buyers Return to Treasury Market",
-    "teaser": "US bond yields suddenly retreated from recent highs as buyers stepped back into the Treasury market. This dynamic influences real yields and rate expectations, directly impacting the valuation of XAU/USD.",
-    "headline_km": "អត្រាការប្រាក់សញ្ញាប័ណ្ណធ្លាក់ចុះ ខណៈអ្នកទិញត្រឡប់ចូលទីផ្សារ Treasury វិញ",
-    "teaser_km": "អត្រាការប្រាក់សញ្ញាប័ណ្ណអាមេរិកបានធ្លាក់ចុះយ៉ាងលឿនពីកម្រិតខ្ពស់ថ្មីៗនេះ ខណៈដែលអ្នកទិញបានចូលមកទីផ្សារ Treasury វិញ។ ចលនានេះមានឥទ្ធិពលលើអត្រាការប្រាក់ពិតប្រាកដ និងការរំពឹងទុកលើអត្រាការប្រាក់ ដែលប៉ះពាល់ផ្ទាល់ដល់តម្លៃ XAU/USD។",
-    "impact": "bullish",
-    "source_name": "MarketWatch.com - Top Stories",
-    "source_url": "https://www.marketwatch.com/story/bond-yields-suddenly-retreat-from-recent-highs-as-buyers-step-back-into-the-treasury-market-e3840e3d?mod=mw_rss_topstories"
   }
 ]
