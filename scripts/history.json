@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-10-28",
-    "headline": "Loonie Strengthens Against Dollar After Bank of Canada Rate Hike",
-    "image_subject": "Plain gold bars with blank unmarked surfaces, the Bank of Canada headquarters building facade alongside Canadian maple leaf currency coins, and a single sideways-pointing arrow indicating mixed market conditions.",
-    "link": "https://finance.yahoo.com/markets/currencies/articles/canadian-dollar-strengthens-against-greenback-172825125.html?.tsrc=rss",
-    "alert": false
-  },
-  {
-    "date": "2026-10-28",
     "headline": "Federal Reserve Issues New FOMC Statement",
     "image_subject": "Plain gold bars with blank unmarked surfaces, the Federal Reserve building facade, and a single sideways-pointing arrow indicating mixed market conditions.",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
@@ -837,6 +830,13 @@
     "headline": "Ukraine and Russia Back Holiday Ceasefire Talks, Pressuring Gold",
     "image_subject": "Plain gold bars with blank unmarked surfaces positioned beside a diplomatic negotiation table and a stylized olive branch symbol, accompanied by a single downward-pointing arrow indicating bearish market pressure.",
     "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+    "alert": true
+  },
+  {
+    "date": "2026-12-12",
+    "headline": "10-Year Treasury Yield Drops Fast as Rate Peak Eyed",
+    "image_subject": "Plain gold bars with blank unmarked surfaces beside an official government bond document and a descending yield curve line, accompanied by a single upward-pointing arrow indicating bullish market momentum.",
+    "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
     "alert": true
   }
 ]
