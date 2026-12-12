@@ -1,5 +1,16 @@
 [
   {
+    "slug": "2026-12-12-fed-officials-signal-more-hikes-as-inflation-concerns-mount",
+    "date": "2026-12-12",
+    "headline": "Fed Officials Signal More Hikes as Inflation Concerns Mount",
+    "teaser": "Federal Reserve policymakers warned that inflation is worsening, with Waller calling for further interest rate hikes. Higher interest rate expectations typically lift the US dollar and weigh on non-yielding gold.",
+    "headline_km": "មន្ត្រី Fed បង្ហាញសញ្ញាដំឡើងអត្រាការប្រាក់បន្ថែម ខណៈក្តីបារម្ភអតិផរណាកើនឡើង",
+    "teaser_km": "មន្ត្រី Fed បានព្រមានថាអតិផរណាកំពុងមានសភាពធ្ងន់ធ្ងរឡើង ដោយ Waller បានជំរុញឱ្យមានការដំឡើងអត្រាការប្រាក់បន្ថែមទៀត។ ការរំពឹងទុកលើអត្រាការប្រាក់ខ្ពស់ជាទូទៅជួយលើកកម្ពស់ដុល្លារអាមេរិក និងដាក់សម្ពាធលើមាស។",
+    "impact": "bearish",
+    "source_name": "Finance",
+    "source_url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html"
+  },
+  {
     "slug": "2026-12-11-oil-tumbles-on-iran-peace-hopes-pressuring-gold",
     "date": "2026-12-11",
     "headline": "Oil Tumbles on Iran Peace Hopes, Pressuring Gold",
@@ -2187,16 +2198,5 @@
     "impact": "bullish",
     "source_name": "Economy",
     "source_url": "https://www.cnbc.com/2026/10/02/jobs-report-september-2026.html"
-  },
-  {
-    "slug": "2026-10-02-gold-steadifies-as-markets-await-u-s-jobs-data",
-    "date": "2026-10-02",
-    "headline": "Gold Steadifies as Markets Await U.S. Jobs Data",
-    "teaser": "Gold prices remained little changed while investors awaited crucial U.S. labor market reports. A stronger dollar and high yields weighed on non-yielding bullion.",
-    "headline_km": "មាសមានភាពនឹងនរ ខណៈទីផ្សាររង់ចាំទិន្នន័យការងារអាមេរិក",
-    "teaser_km": "តម្លៃមាសមានការផ្លាស់ប្តូរតិចតួចប៉ុណ្ណោះ ខណៈអ្នកវិនិយោគរង់ចាំរបាយការណ៍ទីផ្សារការងារអាមេរិកដ៏សំខាន់។ ការងើបឡើងនៃដុល្លារអាមេរិក និងអត្រាការប្រាក់រតនាគារខ្ពស់បានដាក់សម្ពាធដល់លោហៈមានតម្លៃនេះ។",
-    "impact": "mixed",
-    "source_name": "Yahoo! Finance: GC=F News",
-    "source_url": "https://finance.yahoo.com/markets/commodities/articles/gold-steadies-stronger-dollar-higher-053651390.html?.tsrc=rss"
   }
 ]
