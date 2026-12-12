@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-10-28",
-    "headline": "Gold Drops Toward $4,040 as Dollar Gains Before Fed",
-    "image_subject": "Plain gold bars with blank unmarked surfaces, a glowing tech stock board alongside a trading desk terminal, and a single downward-pointing arrow representing declining prices.",
-    "link": "https://investorshub.advfn.com/market-news/article/38750/gold-prices-decline-towards-4040-as-stronger-dollar-and-fed-rate-outlook-weigh-on-bullion?.tsrc=rss",
-    "alert": true
-  },
-  {
-    "date": "2026-10-28",
     "headline": "Loonie Strengthens Against Dollar After Bank of Canada Rate Hike",
     "image_subject": "Plain gold bars with blank unmarked surfaces, the Bank of Canada headquarters building facade alongside Canadian maple leaf currency coins, and a single sideways-pointing arrow indicating mixed market conditions.",
     "link": "https://finance.yahoo.com/markets/currencies/articles/canadian-dollar-strengthens-against-greenback-172825125.html?.tsrc=rss",
@@ -837,6 +830,13 @@
     "headline": "Fed Officials Signal More Hikes as Inflation Concerns Mount",
     "image_subject": "Plain gold bars with blank unmarked surfaces beside a sound wave microphone stand and a stylized price trend graph, accompanied by a single downward-pointing arrow indicating bearish market pressure.",
     "link": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+    "alert": true
+  },
+  {
+    "date": "2026-12-12",
+    "headline": "Ukraine and Russia Back Holiday Ceasefire Talks, Pressuring Gold",
+    "image_subject": "Plain gold bars with blank unmarked surfaces positioned beside a diplomatic negotiation table and a stylized olive branch symbol, accompanied by a single downward-pointing arrow indicating bearish market pressure.",
+    "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
     "alert": true
   }
 ]
