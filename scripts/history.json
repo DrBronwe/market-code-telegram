@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-10-28",
-    "headline": "Federal Reserve Issues New FOMC Statement",
-    "image_subject": "Plain gold bars with blank unmarked surfaces, the Federal Reserve building facade, and a single sideways-pointing arrow indicating mixed market conditions.",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
-    "alert": true
-  },
-  {
-    "date": "2026-10-28",
     "headline": "Oil Climbs on Reports of US-Israel Action Against Iran",
     "image_subject": "Plain gold bars with blank unmarked surfaces, a modern naval military destroyer warship navigating ocean waters with radar antennas, and a single upward-pointing arrow indicating bullish market sentiment.",
     "link": "https://finance.yahoo.com/markets/commodities/articles/canada-commodities-oil-prices-jump-135713532.html?.tsrc=rss",
@@ -837,6 +830,13 @@
     "headline": "10-Year Treasury Yield Drops Fast as Rate Peak Eyed",
     "image_subject": "Plain gold bars with blank unmarked surfaces beside an official government bond document and a descending yield curve line, accompanied by a single upward-pointing arrow indicating bullish market momentum.",
     "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
+    "alert": true
+  },
+  {
+    "date": "2026-12-14",
+    "headline": "Morgan Stanley Strategist Signals Peak Hawkishness as Yields Fall",
+    "image_subject": "Plain gold bars with blank unmarked surfaces beside a digital market display showing a descending bond yield graph and a stylized bank ledger, accompanied by a single upward-pointing arrow indicating bullish market momentum.",
+    "link": "https://www.marketwatch.com/story/morgan-stanley-strategist-says-peak-hawkishness-is-serving-up-a-second-fat-pitch-for-stocks-e6f6bc9e?mod=mw_rss_topstories",
     "alert": true
   }
 ]
