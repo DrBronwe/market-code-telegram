@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-10-29",
-    "headline": "Gold Slips as Fed Holds Rates Without Clear Guidance",
-    "image_subject": "Plain gold bars with blank unmarked surfaces, a heavy circular central bank vault door, and a single downward-pointing arrow indicating bearish price movement.",
-    "link": "https://finance.yahoo.com/markets/commodities/articles/gold-slips-fed-holds-rates-015115459.html?.tsrc=rss",
-    "alert": true
-  },
-  {
-    "date": "2026-10-29",
     "headline": "Gold Dips as Fed Holds Rates and Awaits Inflation Data",
     "image_subject": "Plain gold bars with blank unmarked surfaces, the Federal Reserve building facade, and a single downward-pointing arrow representing declining prices.",
     "link": "https://investorshub.advfn.com/market-news/article/38858/gold-prices-fall-to-4038-as-investors-await-us-inflation-data-following-fed-rate-decision?.tsrc=rss",
@@ -837,6 +830,13 @@
     "headline": "RBA Sells 36 Tonnes of Gold in Reserve Overhaul",
     "image_subject": "Plain gold bars with blank unmarked surfaces beside a heavy central bank vault gate and an outline map of Australia with a downward-pointing arrow indicating bearish market pressure.",
     "link": "https://finance.yahoo.com/markets/commodities/articles/rba-sold-36-tonnes-gold-000252788.html?.tsrc=rss",
+    "alert": true
+  },
+  {
+    "date": "2026-12-15",
+    "headline": "Fed Musalem Signals More Rate Hikes to Control Inflation",
+    "image_subject": "Plain gold bars with blank unmarked surfaces beside a curved monumental gateway arch and a television broadcast camera on a tripod, accompanied by a single downward-pointing arrow indicating bearish market pressure.",
+    "link": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
     "alert": true
   }
 ]

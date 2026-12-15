@@ -1,5 +1,16 @@
 [
   {
+    "slug": "2026-12-15-fed-musalem-signals-more-rate-hikes-to-control-inflation",
+    "date": "2026-12-15",
+    "headline": "Fed Musalem Signals More Rate Hikes to Control Inflation",
+    "teaser": "St. Louis Fed President Musalem stated on CNBC that a few more rate hikes may be needed to control inflation. Higher borrowing costs and a firmer US dollar typically curb investor demand for non-yielding gold.",
+    "headline_km": "លោក Musalem នៃ Fed បង្ហាញសញ្ញាដំឡើងអត្រាការប្រាក់បន្ថែមដើម្បីទប់ស្កាត់អតិផរណា",
+    "teaser_km": "ប្រធាន Fed ប្រចាំ St. Louis លោក Musalem បានលើកឡើងតាម CNBC ថា ការដំឡើងអត្រាការប្រាក់ពីរបីលើកទៀតប្រហែលជាចាំបាច់ដើម្បីគ្រប់គ្រងអតិផរណា។ ការកើនឡើងថ្លៃដើមខ្ចីប្រាក់ និងដុល្លារអាមេរិកដែលរឹងមាំជាទូទៅដាក់សម្ពាធលើតម្រូវការមាសដែលគ្មានការប្រាក់។",
+    "impact": "bearish",
+    "source_name": "Finance",
+    "source_url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html"
+  },
+  {
     "slug": "2026-12-15-rba-sells-36-tonnes-of-gold-in-reserve-overhaul",
     "date": "2026-12-15",
     "headline": "RBA Sells 36 Tonnes of Gold in Reserve Overhaul",
@@ -2187,16 +2198,5 @@
     "impact": "mixed",
     "source_name": "Yahoo! Finance: GC=F News",
     "source_url": "https://finance.yahoo.com/markets/commodities/articles/gold-edges-higher-markets-weigh-004108434.html?.tsrc=rss"
-  },
-  {
-    "slug": "2026-10-05-gold-edges-higher-as-labor-slowdown-offsets-elevated-yields",
-    "date": "2026-10-05",
-    "headline": "Gold Edges Higher as Labor Slowdown Offsets Elevated Yields",
-    "teaser": "Gold edged higher on Monday following its sharpest weekly decline since June. Slower U.S. labor momentum eased Federal Reserve rate hike bets, but elevated Treasury yields and oil prices limited gains.",
-    "headline_km": "មាសឡើងថ្លៃបន្តិច ខណៈទីផ្សារការងារថយចុះទប់ទល់នឹងទិន្នផលសញ្ញាបណ្ណខ្ពស់",
-    "teaser_km": "តម្លៃមាសបានកើនឡើងបន្តិចកាលពីថ្ងៃចន្ទ បន្ទាប់ពីការធ្លាក់ចុះប្រចាំសប្តាហ៍ខ្លាំងបំផុតចាប់តាំងពីខែមិថុនា។ ការថយចុះកម្តៅនៃទីផ្សារការងារសហរដ្ឋអាមេរិកបានកាត់បន្ថយការរំពឹងទុកលើការដំឡើងអត្រាការប្រាក់ Fed ប៉ុន្តែទិន្នផលសញ្ញាបណ្ណខ្ពស់បានដាក់សម្ពាធលើការងើបឡើងនេះ។",
-    "impact": "mixed",
-    "source_name": "Yahoo! Finance: GC=F News",
-    "source_url": "https://finance.yahoo.com/markets/commodities/articles/gold-edges-higher-weekly-slide-014610629.html?.tsrc=rss"
   }
 ]
