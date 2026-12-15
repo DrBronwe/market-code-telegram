@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-10-28",
-    "headline": "Oil Climbs on Reports of US-Israel Action Against Iran",
-    "image_subject": "Plain gold bars with blank unmarked surfaces, a modern naval military destroyer warship navigating ocean waters with radar antennas, and a single upward-pointing arrow indicating bullish market sentiment.",
-    "link": "https://finance.yahoo.com/markets/commodities/articles/canada-commodities-oil-prices-jump-135713532.html?.tsrc=rss",
-    "alert": true
-  },
-  {
     "date": "2026-10-29",
     "headline": "Gold Slips as Fed Holds Rates Without Clear Guidance",
     "image_subject": "Plain gold bars with blank unmarked surfaces, a heavy circular central bank vault door, and a single downward-pointing arrow indicating bearish price movement.",
@@ -837,6 +830,13 @@
     "headline": "Morgan Stanley Strategist Signals Peak Hawkishness as Yields Fall",
     "image_subject": "Plain gold bars with blank unmarked surfaces beside a digital market display showing a descending bond yield graph and a stylized bank ledger, accompanied by a single upward-pointing arrow indicating bullish market momentum.",
     "link": "https://www.marketwatch.com/story/morgan-stanley-strategist-says-peak-hawkishness-is-serving-up-a-second-fat-pitch-for-stocks-e6f6bc9e?mod=mw_rss_topstories",
+    "alert": true
+  },
+  {
+    "date": "2026-12-15",
+    "headline": "RBA Sells 36 Tonnes of Gold in Reserve Overhaul",
+    "image_subject": "Plain gold bars with blank unmarked surfaces beside a heavy central bank vault gate and an outline map of Australia with a downward-pointing arrow indicating bearish market pressure.",
+    "link": "https://finance.yahoo.com/markets/commodities/articles/rba-sold-36-tonnes-gold-000252788.html?.tsrc=rss",
     "alert": true
   }
 ]
