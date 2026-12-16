@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-10-30",
-    "headline": "Gold Slides Below $4,000 as Inflation Worries Mount",
-    "image_subject": "Plain gold bars with blank unmarked surfaces beside an industrial oil refinery storage tank and pipeline facility, with a single downward-pointing arrow indicating bearish market pressure.",
-    "link": "https://finance.yahoo.com/markets/commodities/articles/gold-hovers-near-4-000-014613798.html?.tsrc=rss",
-    "alert": true
-  },
-  {
-    "date": "2026-10-30",
     "headline": "ECB Holds Rate at 2.5% as Traders Eye December Hike",
     "image_subject": "Plain gold bars with blank unmarked surfaces, the European Central Bank Eurotower building facade alongside euro currency coins, and a single sideways-pointing arrow indicating mixed market conditions.",
     "link": "https://www.cnbc.com/2026/10/29/european-central-bank-interest-rates.html",
@@ -837,6 +830,13 @@
     "headline": "US Wholesale Prices Slip 0.1% While Core Rises 0.4%",
     "image_subject": "Plain gold bars with blank unmarked surfaces positioned beside stacked industrial shipping crates and an logistics warehouse loading bay, accompanied by a single horizontal sideways-pointing arrow indicating mixed market conditions.",
     "link": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+    "alert": true
+  },
+  {
+    "date": "2026-12-16",
+    "headline": "Major Central Banks Poised for Synchronized Interest Rate Hikes",
+    "image_subject": "Plain gold bars with blank unmarked surfaces beside three classical bank columns and an exchange globe, accompanied by a single downward-pointing arrow indicating bearish market pressure.",
+    "link": "https://www.marketwatch.com/story/global-central-banks-are-poised-for-a-rare-wave-of-synchronized-rate-hikes-here-is-what-markets-expect-7bd13d3b?mod=mw_rss_topstories",
     "alert": true
   }
 ]

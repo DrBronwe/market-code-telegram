@@ -1,11 +1,11 @@
 [
   {
-    "headline": "US Wholesale Prices Slip 0.1% While Core Rises 0.4%",
-    "teaser": "United States wholesale prices slipped 0.1% in November, yet core producer inflation excluding food and energy increased 0.4%. The mixed inflation signal leaves gold traders weighing Federal Reserve interest rate expectations.",
-    "headline_km": "តម្លៃលក់ដុំអាមេរិកធ្លាក់ចុះ 0.1% ខណៈ Core កើនឡើង 0.4%",
-    "teaser_km": "តម្លៃលក់ដុំនៅសហរដ្ឋអាមេរិកបានធ្លាក់ចុះ 0.1% នៅក្នុងខែវិច្ឆិកា ប៉ុន្តែ core អតិផរណាដែលមិនរាប់បញ្ចូលអាហារនិងថាមពលបានកើនឡើង 0.4%។ សញ្ញាចម្រុះនៃអតិផរណានេះធ្វើឱ្យអ្នកជួញដូរមាសតាមដានការរំពឹងទុកលើអត្រាការប្រាក់របស់ Fed។",
-    "impact": "mixed",
-    "url": "https://drbronwe.github.io/market-code-telegram/news/2026-12-16-us-wholesale-prices-slip-0-1-while-core-rises-0-4.html",
-    "image_path": "../docs/news/2026-12-16-us-wholesale-prices-slip-0-1-while-core-rises-0-4.jpg"
+    "headline": "Major Central Banks Poised for Synchronized Interest Rate Hikes",
+    "teaser": "The European Central Bank, Bank of England, and Bank of Japan are anticipated to lift interest rates this week. Synchronized tightening lifts global bond yields, increasing competition against non-yielding gold.",
+    "headline_km": "ធនាគារកណ្តាល ធំៗត្រៀមដំឡើង អត្រាការប្រាក់ ដំណាលគ្នា",
+    "teaser_km": "ECB, BoE និង BoJ ត្រូវបានរំពឹងថានឹងដំឡើង អត្រាការប្រាក់ នៅក្នុងសប្តាហ៍នេះ។ ការរឹតបន្តឹងគោលនយោបាយដំណាលគ្នានេះបង្កើនផលប័ត្រសកល ដែលអាចជះឥទ្ធិពលលើតម្លៃ មាស។",
+    "impact": "bearish",
+    "url": "https://drbronwe.github.io/market-code-telegram/news/2026-12-16-major-central-banks-poised-for-synchronized-interest-rate-hikes.html",
+    "image_path": "../docs/news/2026-12-16-major-central-banks-poised-for-synchronized-interest-rate-hikes.jpg"
   }
 ]
