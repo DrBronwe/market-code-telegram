@@ -1,5 +1,16 @@
 [
   {
+    "slug": "2026-12-16-gold-retreats-as-10-year-yield-climbs-to-4-85",
+    "date": "2026-12-16",
+    "headline": "Gold Retreats as 10-Year Yield Climbs to 4.85%",
+    "teaser": "Gold declined and erased previous gains as US Treasury yields pushed higher. The move matters for gold because a firmer dollar and higher yields reduce bullion demand.",
+    "headline_km": "មាសធ្លាក់ចុះខណៈទិន្នផលសញ្ញាបណ្ណ 10 ឆ្នាំឡើងដល់ 4.85%",
+    "teaser_km": "តម្លៃមាសបានធ្លាក់ចុះ និងបាត់បង់ការកើនឡើងកាលពីថ្ងៃមុន ខណៈទិន្នផលសញ្ញាបណ្ណអាមេរិកបានកើនឡើងខ្ពស់។ ព្រឹត្តិការណ៍នេះសំខាន់សម្រាប់មាស ព្រោះប្រាក់ដុល្លារអាមេរិកកាន់តែរឹងមាំ និងទិន្នផលកើនឡើងបានកាត់បន្ថយតម្រូវការលើលោហៈធាតុមានតម្លៃ។",
+    "impact": "bearish",
+    "source_name": "Yahoo! Finance: GC=F News",
+    "source_url": "https://finance.yahoo.com/video/volatilitys-price-admission-says-ponczek-173154886.html?.tsrc=rss"
+  },
+  {
     "slug": "2026-12-16-major-central-banks-poised-for-synchronized-interest-rate-hikes",
     "date": "2026-12-16",
     "headline": "Major Central Banks Poised for Synchronized Interest Rate Hikes",
@@ -2187,16 +2198,5 @@
     "impact": "mixed",
     "source_name": "Yahoo! Finance: GC=F News",
     "source_url": "https://finance.yahoo.com/markets/commodities/articles/gold-holds-near-4-140-012306866.html?.tsrc=rss"
-  },
-  {
-    "slug": "2026-10-05-sec-clears-leveraged-crypto-and-precious-metals-exchange-funds",
-    "date": "2026-10-05",
-    "headline": "SEC Clears Leveraged Crypto and Precious Metals Exchange Funds",
-    "teaser": "The agency approved a Cboe rule for funds tracking daily moves of Bitcoin, Ethereum, gold, silver, oil, and natural gas. New regulated derivative products could shift institutional sentiment and trading volumes across physical and paper gold markets.",
-    "headline_km": "SEC អනුម័តមូលនិធិ leveraged សម្រាប់គ្រីបតូ និងលោហៈមានតម្លៃ",
-    "teaser_km": "ទីភ្នាក់ងារនេះបានអនុម័តច្បាប់ Cboe សម្រាប់មូលនិធិដែលតាមដានការផ្លាស់ប្តូរតម្លៃប្រចាំថ្ងៃរបស់ Bitcoin, Ethereum, មាស និងប្រាក់។ ផលិតផលនិស្សន្ទវត្ថុថ្មីទាំងនេះអាចផ្លាស់ប្តូរអារម្មណ៍វិនិយោគិន និងបរិមាណជួញដូរលើទីផ្សារមាស។",
-    "impact": "mixed",
-    "source_name": "Yahoo! Finance: GC=F News",
-    "source_url": "https://decrypt.co/380108/sec-clears-3x-leveraged-bitcoin-ethereum-funds?.tsrc=rss"
   }
 ]
