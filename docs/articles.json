@@ -1,5 +1,16 @@
 [
   {
+    "slug": "2026-12-16-us-bank-etfs-enter-bear-market-as-yield-curve-flattens",
+    "date": "2026-12-16",
+    "headline": "US Bank ETFs Enter Bear Market as Yield Curve Flattens",
+    "teaser": "Two bank exchange-traded funds fell for twelve straight sessions, plunging the sector into bear market territory. Prolonged banking weakness and a flattening Treasury yield curve could spur safe-haven demand for gold.",
+    "headline_km": "មូលនិធិ ETF ធនាគារធ្លាក់ចូល Bear Market ខណៈ Yield Curve រាបស្មើ",
+    "teaser_km": "មូលនិធិ ETF ធនាគារចំនួន 2 បានធ្លាក់ចុះ 12 វគ្គជាប់ៗគ្នា ដែលបានរុញច្រានវិស័យនេះចូលទៅក្នុងទីផ្សារធ្លាក់ចុះ Bear Market។ ភាពទន់ខ្សោយអូសបន្លាយក្នុងវិស័យធនាគារ និងកំណើនរាបស្មើនៃ Treasury yield curve អាចជំរុញតម្រូវការទ្រព្យសម្បត្តិសុវត្ថិភាពសម្រាប់មាស។",
+    "impact": "bullish",
+    "source_name": "Finance",
+    "source_url": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html"
+  },
+  {
     "slug": "2026-12-16-gold-retreats-as-10-year-yield-climbs-to-4-85",
     "date": "2026-12-16",
     "headline": "Gold Retreats as 10-Year Yield Climbs to 4.85%",
@@ -2187,16 +2198,5 @@
     "impact": "mixed",
     "source_name": "Yahoo! Finance: GC=F News",
     "source_url": "https://finance.yahoo.com/markets/commodities/articles/gold-steadies-stronger-dollar-yields-233914209.html?.tsrc=rss"
-  },
-  {
-    "slug": "2026-10-06-gold-holds-near-usd-4-140-as-dollar-and-yields-offset-fed-rate-outlook",
-    "date": "2026-10-06",
-    "headline": "Gold Holds Near USD 4,140 as Dollar and Yields Offset Fed Rate Outlook",
-    "teaser": "Gold prices held steady near USD 4,140 following a recovery from recent weekly declines. A stronger US dollar and elevated Treasury yields offset support from lower Federal Reserve rate hike expectations.",
-    "headline_km": "មាសរក្សាទីតាំងប្រហែល 4140 ដុល្លារអាមេរិក ខណៈប្រាក់ដុល្លារ និងអត្រាការប្រាក់ទប់ទល់នឹងការរំពឹងទុកលើអត្រាការប្រាក់របស់ Fed",
-    "teaser_km": "តម្លៃមាសបានស្ថិតូនៅកម្រិតស្ថិរភាពជុំវិញ 4140 ដុល្លារអាមេរិក បន្ទាប់ពីការងើបឡើងវិញពីការធ្លាក់ចុះប្រចាំសប្តាហ៍។ ការងើបឡើងនៃតម្លៃប្រាក់ដុល្លារអាមេរិក និងផលប័ណ្ណបំណុលបានទូទាត់ទម្ងន់ជាមួយនឹងការរំពឹងទុកថារួមបន្ថយការដំឡើងអត្រាការប្រាក់របស់ធនាគារកណ្តាល។",
-    "impact": "mixed",
-    "source_name": "Yahoo! Finance: GC=F News",
-    "source_url": "https://finance.yahoo.com/markets/commodities/articles/gold-holds-near-4-140-012306866.html?.tsrc=rss"
   }
 ]
