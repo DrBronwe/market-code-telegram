@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-10-29",
-    "headline": "TSX Slips as Gold Miners Fall on US Inflation Data",
-    "image_subject": "Plain gold bars with blank unmarked surfaces, a Toronto stock exchange financial building exterior alongside a US inflation trend chart, and a single downward-pointing arrow indicating bearish market conditions.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/tsx-slips-gold-miners-tumble-160010055.html?.tsrc=rss",
-    "alert": true
-  },
-  {
-    "date": "2026-10-29",
     "headline": "US Dollar Dips Against Loonie as Oil and Yields Fall",
     "image_subject": "Plain gold bars with blank unmarked surfaces, a US dollar banknote alongside a falling Treasury bond yield chart and a single upward-pointing arrow indicating bullish market sentiment.",
     "link": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-nudges-lower-against-175340275.html?.tsrc=rss",
@@ -837,6 +830,13 @@
     "headline": "Fed’s Williams Signals More Rate Hikes Citing AI",
     "image_subject": "Plain gold bars with blank unmarked surfaces beside an intricate microchip processor circuit board and an analytical financial balance scale, accompanied by a single downward-pointing arrow indicating bearish market pressure.",
     "link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+    "alert": true
+  },
+  {
+    "date": "2026-12-16",
+    "headline": "Gold Slips as Dollar Strengthens on Fed Hike Expectations",
+    "image_subject": "Plain gold bars with blank unmarked surfaces positioned beside a cluster of currency banknotes and a stylized globe projection, accompanied by a single downward-pointing arrow indicating bearish market pressure.",
+    "link": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-slip-dollar-strengthens-042947979.html?.tsrc=rss",
     "alert": true
   }
 ]
