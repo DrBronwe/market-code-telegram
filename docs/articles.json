@@ -1,5 +1,16 @@
 [
   {
+    "slug": "2026-12-16-us-wholesale-prices-slip-0-1-while-core-rises-0-4",
+    "date": "2026-12-16",
+    "headline": "US Wholesale Prices Slip 0.1% While Core Rises 0.4%",
+    "teaser": "United States wholesale prices slipped 0.1% in November, yet core producer inflation excluding food and energy increased 0.4%. The mixed inflation signal leaves gold traders weighing Federal Reserve interest rate expectations.",
+    "headline_km": "តម្លៃលក់ដុំអាមេរិកធ្លាក់ចុះ 0.1% ខណៈ Core កើនឡើង 0.4%",
+    "teaser_km": "តម្លៃលក់ដុំនៅសហរដ្ឋអាមេរិកបានធ្លាក់ចុះ 0.1% នៅក្នុងខែវិច្ឆិកា ប៉ុន្តែ core អតិផរណាដែលមិនរាប់បញ្ចូលអាហារនិងថាមពលបានកើនឡើង 0.4%។ សញ្ញាចម្រុះនៃអតិផរណានេះធ្វើឱ្យអ្នកជួញដូរមាសតាមដានការរំពឹងទុកលើអត្រាការប្រាក់របស់ Fed។",
+    "impact": "mixed",
+    "source_name": "Economy",
+    "source_url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
+  },
+  {
     "slug": "2026-12-16-gold-slips-as-dollar-strengthens-on-fed-hike-expectations",
     "date": "2026-12-16",
     "headline": "Gold Slips as Dollar Strengthens on Fed Hike Expectations",
@@ -2187,16 +2198,5 @@
     "impact": "mixed",
     "source_name": "Yahoo! Finance: GC=F News",
     "source_url": "https://finance.yahoo.com/markets/stocks/articles/3-us-tech-stocks-investors-170728410.html?.tsrc=rss"
-  },
-  {
-    "slug": "2026-10-05-nasdaq-hits-highs-as-wall-street-splits-and-yields-creep",
-    "date": "2026-10-05",
-    "headline": "Nasdaq Hits Highs as Wall Street Splits and Yields Creep",
-    "teaser": "Wall Street closed the week divided as the Nasdaq reached new highs while the Dow slipped and Treasury yields ticked upward. Precious metals including gold advanced alongside this broader market action.",
-    "headline_km": "Nasdaq ឡើងថ្លៃខ្ពស់ ខណៈទីផ្សារភាគហ៊ុនអាមេរិកបែងចែកនិន្នាការនិងអត្រាផលចំណូលកើនឡើង",
-    "teaser_km": "ទីផ្សារភាគហ៊ុន Wall Street បិទបញ្ចប់សប្តាហ៍ដោយមានភាពខុសគ្នា ដោយ Nasdaq ឡើងដល់កម្រិតខ្ពស់ថ្មី ខណៈ Dow ធ្លាក់ចុះ។ មាសបានកើនឡើងទន្ទឹមនឹងការប្រែប្រួលនៃទីផ្សារទូទៅនេះ។",
-    "impact": "bullish",
-    "source_name": "Yahoo! Finance: GC=F News",
-    "source_url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-hits-fresh-highs-while-182800216.html?.tsrc=rss"
   }
 ]

@@ -1,11 +1,11 @@
 [
   {
-    "headline": "Gold Slips as Dollar Strengthens on Fed Hike Expectations",
-    "teaser": "តម្លៃមាស spot ធ្លាក់ចុះ 0.5% ហើយកិច្ចសន្យាអនាគតអាមេរិកធ្លាក់ 0.9% ខណៈដុល្លារអាមេរិកឡើងថ្លៃដោយសារការរំពឹងទុកការដំឡើងការប្រាក់ Fed។ ការរំពឹងទុកនេះជំរុញដុល្លារ និងបង្កើនថ្លៃដើមឱកាសនៃការកាន់កាប់មាសដែលគ្មានផលទុន។",
-    "headline_km": "មាសធ្លាក់ថ្លៃ ខណៈដុល្លារអាមេរិកឡើងថ្លៃដោយសារការរំពឹងទុកលើការដំឡើងការប្រាក់ Fed",
-    "teaser_km": "",
-    "impact": "bearish",
-    "url": "https://drbronwe.github.io/market-code-telegram/news/2026-12-16-gold-slips-as-dollar-strengthens-on-fed-hike-expectations.html",
-    "image_path": "../docs/news/2026-12-16-gold-slips-as-dollar-strengthens-on-fed-hike-expectations.jpg"
+    "headline": "US Wholesale Prices Slip 0.1% While Core Rises 0.4%",
+    "teaser": "United States wholesale prices slipped 0.1% in November, yet core producer inflation excluding food and energy increased 0.4%. The mixed inflation signal leaves gold traders weighing Federal Reserve interest rate expectations.",
+    "headline_km": "តម្លៃលក់ដុំអាមេរិកធ្លាក់ចុះ 0.1% ខណៈ Core កើនឡើង 0.4%",
+    "teaser_km": "តម្លៃលក់ដុំនៅសហរដ្ឋអាមេរិកបានធ្លាក់ចុះ 0.1% នៅក្នុងខែវិច្ឆិកា ប៉ុន្តែ core អតិផរណាដែលមិនរាប់បញ្ចូលអាហារនិងថាមពលបានកើនឡើង 0.4%។ សញ្ញាចម្រុះនៃអតិផរណានេះធ្វើឱ្យអ្នកជួញដូរមាសតាមដានការរំពឹងទុកលើអត្រាការប្រាក់របស់ Fed។",
+    "impact": "mixed",
+    "url": "https://drbronwe.github.io/market-code-telegram/news/2026-12-16-us-wholesale-prices-slip-0-1-while-core-rises-0-4.html",
+    "image_path": "../docs/news/2026-12-16-us-wholesale-prices-slip-0-1-while-core-rises-0-4.jpg"
   }
 ]
