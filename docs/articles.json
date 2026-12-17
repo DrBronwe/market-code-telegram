@@ -1,5 +1,16 @@
 [
   {
+    "slug": "2026-12-17-fed-s-goolsbee-warns-ai-poses-dangerous-inflation-threat",
+    "date": "2026-12-17",
+    "headline": "Fed’s Goolsbee Warns AI Poses Dangerous Inflation Threat",
+    "teaser": "Chicago Fed President Goolsbee warned that AI poses a dangerous inflation threat while energy and tariff pressures wane. This inflation outlook could alter Federal Reserve interest rate expectations and drive XAU/USD volatility.",
+    "headline_km": "លោក Goolsbee នៃ Fed ព្រមានថា AI បង្កការគំរាមកំហែងអតិផរណាដ៏គ្រោះថ្នាក់",
+    "teaser_km": "ប្រធាន Fed សាខា Chicago លោក Goolsbee បានព្រមានថា AI កំពុងបង្កការគំរាមកំហែងអតិផរណាដ៏គ្រោះថ្នាក់ ខណៈសម្ពាធពីថាមពលនិងពន្ធគយចាប់ផ្តើមថមថយ។ ទស្សនវិស័យអតិផរណានេះអាចជះឥទ្ធិពលដល់ការរំពឹងទុកអត្រាការប្រាក់របស់ Fed និងជំរុញការប្រែប្រួលតម្លៃ XAU/USD។",
+    "impact": "bearish",
+    "source_name": "Finance",
+    "source_url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html"
+  },
+  {
     "slug": "2026-12-17-rbc-projects-gold-to-average-4-225-in-2027",
     "date": "2026-12-17",
     "headline": "RBC Projects Gold to Average $4,225 in 2027",
@@ -2187,16 +2198,5 @@
     "impact": "mixed",
     "source_name": "Yahoo! Finance: GC=F News",
     "source_url": "https://www.fool.com/coverage/stock-market-today/2026/10/06/stock-market-midday-oct-6-s-and-p-500-sets-new-high-nuclear-stocks-surge/?.tsrc=rss"
-  },
-  {
-    "slug": "2026-10-06-us-trade-deficit-widens-to-105-6-billion",
-    "date": "2026-10-06",
-    "headline": "US Trade Deficit Widens to $105.6 Billion",
-    "teaser": "The US trade deficit expanded significantly to $105.6 billion, exceeding consensus estimates and marking a 13.7% jump from July. This sharp shift in international trade flows holds implications for the US dollar and broader macroeconomic sentiment relevant to gold.",
-    "headline_km": "ឱនភាពពាណិជ្ជកម្មអាមេរិកកើនឡើងដល់ ១០៥.៦ ពាន់លានដុល្លារ",
-    "teaser_km": "ឱនភាពពាណិជ្ជកម្មរបស់សហរដ្ឋអាមេរិកបានពង្រីកខ្លួនដល់ ១០៥.៦ ពាន់លានដុល្លារ ដោយបានកើនឡើង ១៣.៧% ពីខែកក្កដា។ ការផ្លាស់ប្តូរនេះមានសារៈសំខាន់សម្រាប់ទីផ្សារមាសតាមរយៈឥទ្ធិពលលើតម្លៃប្រាក់ដុល្លារអាមេរិក។",
-    "impact": "mixed",
-    "source_name": "Economy",
-    "source_url": "https://www.cnbc.com/2026/10/06/trade-deficit-hits-105point6-billion-widest-since-just-before-trump-tariffs-enacted-last-year.html"
   }
 ]

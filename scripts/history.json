@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-11-02",
-    "headline": "Gold Rebounds As Market Jitters Drive Liquidity Demand",
-    "image_subject": "Plain gold bars with blank unmarked surfaces, a digital liquidity cash flow chart display, and a single sideways-pointing arrow indicating mixed market conditions.",
-    "link": "https://finance.yahoo.com/video/gold-rebounds-investors-seek-cash-160949855.html?.tsrc=rss",
-    "alert": true
-  },
-  {
-    "date": "2026-11-02",
     "headline": "Stocks Rally and Crude Plummets on Middle East Ceasefire Hopes",
     "image_subject": "Plain gold bars with blank unmarked surfaces, an oil refinery production facility with storage tanks and a single downward-pointing arrow indicating bearish market pressure.",
     "link": "https://www.fool.com/coverage/stock-market-today/2026/11/02/stock-market-midday-nov-2-stocks-rally-as-oil-prices-tumble-on-diplomatic-hopes/?.tsrc=rss",
@@ -837,6 +830,13 @@
     "headline": "RBC Projects Gold to Average $4,225 in 2027",
     "image_subject": "Plain gold bars with blank unmarked surfaces beside a stylized corporate forecast report document and an architectural institutional building, accompanied by an upward-pointing arrow indicating bullish momentum.",
     "link": "https://www.proactiveinvestors.com/companies/news/1103757/rbc-expects-gold-to-grind-higher-in-2027-despite-rate-headwinds-1103757.html?.tsrc=rss",
+    "alert": true
+  },
+  {
+    "date": "2026-12-17",
+    "headline": "Fed’s Goolsbee Warns AI Poses Dangerous Inflation Threat",
+    "image_subject": "Plain gold bars with blank unmarked surfaces set before an imposing neoclassical bank auditorium with an elevated podium and microphone, alongside a single downward-pointing arrow.",
+    "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
     "alert": true
   }
 ]
