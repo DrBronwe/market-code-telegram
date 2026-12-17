@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-10-30",
-    "headline": "Gold Slumps and Hits 52-Week Low Amid Safe-Haven Shift",
-    "image_subject": "Plain gold bars with blank unmarked surfaces, a jagged financial market volatility chart line, and a single downward-pointing arrow representing declining prices.",
-    "link": "https://stocktwits.com/news-articles/markets/equity/gold-silver-in-spotlight-after-gld-hits-52-week-low/cZUh6rfR9TD?.tsrc=rss",
-    "alert": true
-  },
-  {
-    "date": "2026-10-30",
     "headline": "Goldman Sachs Flags China Jewelry Sector Risks on Gold Retreat",
     "image_subject": "Plain gold bars with blank unmarked surfaces, an empty glass jewelry showcase counter in a commercial showroom, and a single downward-pointing arrow indicating bearish market pressure.",
     "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-revises-china-jewelry-172512898.html?.tsrc=rss",
@@ -838,5 +831,12 @@
     "image_subject": "Plain gold bars with blank unmarked surfaces beside a towering financial skyscraper building showing cracks and a stylized descending bond curve, accompanied by a single upward-pointing arrow indicating bullish market momentum.",
     "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
     "alert": false
+  },
+  {
+    "date": "2026-12-17",
+    "headline": "Gold Edges Higher Amid Dollar Strength and Fed Rate Bets",
+    "image_subject": "Plain gold bars with blank unmarked surfaces beside the Federal Reserve monumental building and a cluster of currency banknotes, accompanied by a single downward-pointing arrow indicating bearish market pressure.",
+    "link": "https://finance.yahoo.com/markets/commodities/articles/gold-edges-higher-stronger-dollar-022859606.html?.tsrc=rss",
+    "alert": true
   }
 ]
