@@ -1,5 +1,16 @@
 [
   {
+    "slug": "2026-12-17-bank-of-england-holds-interest-rates-at-4-in-surprise-move",
+    "date": "2026-12-17",
+    "headline": "Bank of England Holds Interest Rates at 4% in Surprise Move",
+    "teaser": "The Bank of England defied expectations by holding interest rates steady at 4% instead of raising them. This unexpected pause alters rate expectations and influences currency markets, directly impacting gold (XAU/USD).",
+    "headline_km": "ធនាគារកណ្តាលអង់គ្លេសសម្រេចរក្សាអត្រាការប្រាក់នៅ 4% ក្នុងការបោះឆ្នោតដ៏គួរឱ្យភ្ញាក់ផ្អើល",
+    "teaser_km": "ធនាគារកណ្តាលអង់គ្លេសបានធ្វើឱ្យទីផ្សារភ្ញាក់ផ្អើលដោយការរក្សាអត្រាការប្រាក់នៅកម្រិត 4% ជំនួសឱ្យការដំឡើងវា។ ការផ្អាកដែលមិនបានរំពឹងទុកនេះផ្លាស់ប្តូរការរំពឹងទុកលើអត្រាការប្រាក់ និងជះឥទ្ធិពលដល់ទីផ្សារប្តូរប្រាក់ ដែលប៉ះពាល់ដោយផ្ទាល់ដល់ មាស (XAU/USD)។",
+    "impact": "mixed",
+    "source_name": "Economy",
+    "source_url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+  },
+  {
     "slug": "2026-12-17-gold-edges-higher-amid-dollar-strength-and-fed-rate-bets",
     "date": "2026-12-17",
     "headline": "Gold Edges Higher Amid Dollar Strength and Fed Rate Bets",
@@ -2187,16 +2198,5 @@
     "impact": "mixed",
     "source_name": "Yahoo! Finance: GC=F News",
     "source_url": "https://finance.yahoo.com/markets/stocks/articles/gold-price-volatility-drives-short-124018633.html?.tsrc=rss"
-  },
-  {
-    "slug": "2026-10-06-gold-edges-higher-as-global-conditions-and-inflation-weigh",
-    "date": "2026-10-06",
-    "headline": "Gold Edges Higher as Global Conditions and Inflation Weigh",
-    "teaser": "Gold futures opened higher at $4,169.20 per troy ounce, rising further in early trading as investors monitored domestic and global conditions. This movement highlights how macro sentiment and inflation concerns continue to influence XAU/USD valuations.",
-    "headline_km": "មាសកើនឡើងបន្តិច ខណៈអ្នកវិនិយោគតាមដានស្ថានភាពសកលនិងអតិផរណា",
-    "teaser_km": "តម្លៃអនាគតមាសបានបើកឡើងក្នុងតម្លៃ 4,169.20 ដុល្លារអាមេរិកក្នុងមួយអោន ហើយបានបន្តឡើងថ្លៃបន្ថែមទៀត ខណៈអ្នកវិនិយោគតាមដានស្ថានភាពក្នុងស្រុកនិងសកល។ ការណ៍នេះបង្ហាញពីរបៀបដែលអារម្មណ៍ទីផ្សារនិងបញ្ហាអតិផរណាបន្តប៉ះពាល់ដល់តម្លៃ XAU/USD។",
-    "impact": "bullish",
-    "source_name": "Yahoo! Finance: GC=F News",
-    "source_url": "https://finance.yahoo.com/personal-finance/investing/article/gold-price-today-tuesday-october-6-2026-gold-edges-higher-as-investors-monitor-domestic-and-global-conditions-111213149.html?.tsrc=rss"
   }
 ]
