@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-11-02",
-    "headline": "Ryanair Warns of Higher Airfares on Fuel Price Risks",
-    "image_subject": "Plain gold bars with blank unmarked surfaces, an industrial oil refinery facility with storage tanks and pipeline towers, and a single upward-pointing arrow indicating bullish market movement.",
-    "link": "https://www.bbc.co.uk/news/articles/cr0qkve1x224o?at_medium=RSS&at_campaign=rss",
-    "alert": true
-  },
-  {
     "date": "2026-11-03",
     "headline": "Gold Holds Near $3,950 as Peace Hopes Ease Oil",
     "image_subject": "Plain gold bars with blank unmarked surfaces, the United States Capitol building facade alongside an oil pipeline and storage facility, and a single sideways-pointing arrow indicating mixed market conditions.",
@@ -837,6 +830,13 @@
     "headline": "Gold Holds Gains as US Dollar Rally Stalls",
     "image_subject": "Plain gold bars with blank unmarked surfaces beside a stack of currency banknotes and a declining financial exchange currency chart with an upward-pointing arrow indicating bullish market momentum.",
     "link": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-hold-gains-dollar-020949289.html?.tsrc=rss",
+    "alert": true
+  },
+  {
+    "date": "2026-12-18",
+    "headline": "Japan Raises Rates to 31-Year High as Inflation Climbs",
+    "image_subject": "Plain gold bars with blank unmarked surfaces positioned beside a traditional Japanese pagoda silhouette and a stylized central bank facade, accompanied by a single horizontal sideways-pointing arrow indicating mixed market forces.",
+    "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
     "alert": true
   }
 ]
