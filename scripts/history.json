@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-11-03",
-    "headline": "Gold Slides Below USD 3,950 as Precious Metals Weaken",
-    "image_subject": "Plain gold bars with blank unmarked surfaces, the United States Capitol building facade alongside a US election ballot box, and a single downward-pointing arrow indicating bearish market pressure.",
-    "link": "https://investorshub.advfn.com/market-news/article/39112/gold-falls-below-3950-as-precious-metals-weaken-ahead-of-us-midterm-elections?.tsrc=rss",
-    "alert": true
-  },
-  {
-    "date": "2026-11-03",
     "headline": "Job Openings Surge Past Expectations in Positive Labor Market Sign",
     "image_subject": "Plain gold bars with blank unmarked surfaces, a United States Department of Labor statistical data chart alongside a single downward-pointing arrow indicating bearish market pressure.",
     "link": "https://www.cnbc.com/2026/11/03/job-openings-posted-big-september-gain-in-positive-sign-for-labor-market-ahead-of-payrolls-report.html",
@@ -837,6 +830,13 @@
     "headline": "Gold Recovery Fades as Rate-Hike Odds Reach 85%",
     "image_subject": "Plain gold bars with blank unmarked surfaces beside an oversized percentage dial indicator showing elevated levels, accompanied by a single downward-pointing arrow indicating bearish market pressure.",
     "link": "https://finance.yahoo.com/markets/commodities/articles/golds-recovery-fades-rate-hike-133211162.html?.tsrc=rss",
+    "alert": true
+  },
+  {
+    "date": "2026-12-18",
+    "headline": "Italian Foundries Shift Gold Production From Jewellery to Ingots",
+    "image_subject": "Plain gold bars with blank unmarked surfaces resting beside a glowing industrial metal casting crucible and heavy vault door, accompanied by a single upward-pointing arrow indicating bullish physical demand.",
+    "link": "https://finance.yahoo.com/markets/commodities/articles/jewellery-ingots-italys-gold-changes-163116986.html?.tsrc=rss",
     "alert": true
   }
 ]
