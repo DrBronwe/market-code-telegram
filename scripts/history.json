@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-11-03",
-    "headline": "Gold and Silver Futures Pull Back as Markets Watch US Election",
-    "image_subject": "Plain gold bars with blank unmarked surfaces, a ballot box for an election alongside a United States dollar banknote, and a single sideways-pointing arrow indicating mixed market conditions.",
-    "link": "https://finance.yahoo.com/markets/commodities/articles/five-metals-producers-trade-higher-165200576.html?.tsrc=rss",
-    "alert": false
-  },
-  {
     "date": "2026-11-04",
     "headline": "Gold Holds Near $3,930 Amid Iran Talks and Midterms",
     "image_subject": "Plain gold bars with blank unmarked surfaces, the United States Capitol building facade alongside a diplomatic negotiation table map, and a single sideways-pointing arrow indicating mixed market conditions.",
@@ -838,5 +831,12 @@
     "image_subject": "Plain gold bars with blank unmarked surfaces set beside an antique ticker tape machine and a descending yield graph, accompanied by a single upward-pointing arrow indicating bullish momentum.",
     "link": "https://www.marketwatch.com/story/the-three-hurdles-holding-back-stocks-are-gone-says-morgan-stanley-heres-where-to-put-your-money-next-c109fccc?mod=mw_rss_topstories",
     "alert": false
+  },
+  {
+    "date": "2026-12-21",
+    "headline": "China US Treasury Holdings Drop to 18-Year Low",
+    "image_subject": "Plain gold bars with blank unmarked surfaces set beside a geographic map outline of China and sovereign treasury certificates, accompanied by a single upward-pointing arrow.",
+    "link": "https://www.thestreet.com/crypto/markets/gold-giant-steps-in-as-china-retreats-from-u-s-debt?.tsrc=rss",
+    "alert": true
   }
 ]
