@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-11-04",
-    "headline": "Gold Mining Stocks Surge as US Midterm Results Weaken Dollar",
-    "image_subject": "Plain gold bars with blank unmarked surfaces, the United States Capitol building dome and congressional chambers, and a single upward-pointing arrow indicating bullish market movement.",
-    "link": "https://investorshub.advfn.com/market-news/article/39243/gold-mining-shares-rally-as-democratic-midterm-victory-weakens-us-dollar-and-lifts-bullion-prices?.tsrc=rss",
-    "alert": true
-  },
-  {
-    "date": "2026-11-04",
     "headline": "Investors Rush To Gold As US Dollar Tanks After Midterms",
     "image_subject": "Plain gold bars with blank unmarked surfaces, the Federal Reserve building facade alongside a US dollar banknote, and a single upward-pointing arrow indicating bullish market movement.",
     "link": "https://finance.yahoo.com/markets/commodities/articles/investors-rushing-gold-us-dollar-171949355.html?.tsrc=rss",
@@ -837,6 +830,13 @@
     "headline": "Institutional Investors Shift to Physical Gold Over Derivatives",
     "image_subject": "Plain gold bars with blank unmarked surfaces set inside a reinforced vault entrance beside a stylized corporate institutional seal, accompanied by a single upward-pointing arrow.",
     "link": "https://finance.yahoo.com/markets/commodities/articles/kinross-gold-tsx-k-draws-210925797.html?.tsrc=rss",
+    "alert": true
+  },
+  {
+    "date": "2026-12-21",
+    "headline": "Crimean Bridge Strikes Halt Rail Traffic, Raising Geopolitical Tensions",
+    "image_subject": "Plain gold bars with blank unmarked surfaces positioned in the foreground beside a stylized long railway bridge crossing open water, accompanied by a single upward-pointing arrow indicating bullish safe-haven momentum.",
+    "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
     "alert": true
   }
 ]
