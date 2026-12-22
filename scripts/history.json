@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-11-04",
-    "headline": "Euro Zone Inflation Hits 4% as Looming Rate Hike Pressures Yields",
-    "image_subject": "Plain gold bars with blank unmarked surfaces, the European Central Bank headquarters building facade, and a single sideways-pointing arrow indicating mixed market conditions.",
-    "link": "https://www.cnbc.com/2026/11/04/euro-zone-cpi-inflation-october-ecb-rate-hike.html",
-    "alert": true
-  },
-  {
     "date": "2026-11-05",
     "headline": "Fed's Barkin Signals Gradual Interest Rate Hikes Ahead",
     "image_subject": "Plain gold bars with blank unmarked surfaces, the Federal Reserve building facade, and a single downward-pointing arrow indicating bearish market pressure.",
@@ -838,5 +831,12 @@
     "image_subject": "Plain gold bars with blank unmarked surfaces set beside a classical federal reserve building facade and a falling precious metals price chart, accompanied by a single downward-pointing arrow indicating bearish market pressure.",
     "link": "https://247wallst.com/investing/2026/12/22/gold-prices-today-what-investors-need-to-know-about-golds-latest-move-4/?.tsrc=rss",
     "alert": true
+  },
+  {
+    "date": "2026-12-22",
+    "headline": "China Record-Low Bond Yields Raise Stagnation Concerns",
+    "image_subject": "Plain gold bars with blank unmarked surfaces placed alongside an ornamental sovereign bond certificate and a downward-sloping yield trajectory display, accompanied by a single horizontal sideways-pointing arrow.",
+    "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+    "alert": false
   }
 ]
