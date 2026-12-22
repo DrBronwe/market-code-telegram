@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-11-06",
-    "headline": "Bank of England Hikes Rates, Warns Inflation Near 5%",
-    "image_subject": "Plain gold bars with blank unmarked surfaces, the Bank of England headquarters architectural facade alongside British pound banknotes, and a single sideways-pointing arrow indicating mixed market conditions.",
-    "link": "https://www.cnbc.com/2026/11/05/interest-rates-inflation-uk.html",
-    "alert": true
-  },
-  {
-    "date": "2026-11-06",
     "headline": "US Economy Adds 165,000 Jobs as Unemployment Slips to 4.1%",
     "image_subject": "Plain gold bars with blank unmarked surfaces, a United States Department of Labor statistical employment data report alongside a single downward-pointing arrow indicating bearish market pressure.",
     "link": "https://www.cnbc.com/2026/11/06/jobs-report-october-2026.html",
@@ -837,6 +830,13 @@
     "headline": "Iran Blames US for Deadly Drone Strike in Southern Iraq",
     "image_subject": "Plain gold bars with blank unmarked surfaces set against a surveillance drone silhouette hovering over an arid desert topography, accompanied by a single upward-pointing arrow indicating bullish safe-haven momentum.",
     "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+    "alert": true
+  },
+  {
+    "date": "2026-12-22",
+    "headline": "Israeli Prime Minister Eisenkot to Meet Trump Regarding Iran Strategy",
+    "image_subject": "Plain gold bars with blank unmarked surfaces placed before a stately coastal estate portico with subtropical palm fronds, accompanied by a single upward-pointing arrow.",
+    "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
     "alert": true
   }
 ]
