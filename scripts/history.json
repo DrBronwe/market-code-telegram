@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-11-05",
-    "headline": "Fed's Barkin Signals Gradual Interest Rate Hikes Ahead",
-    "image_subject": "Plain gold bars with blank unmarked surfaces, the Federal Reserve building facade, and a single downward-pointing arrow indicating bearish market pressure.",
-    "link": "https://www.cnbc.com/2026/11/05/barkin-sees-interest-rate-hikes-ahead-but-at-a-gradual-pace.html",
-    "alert": true
-  },
-  {
     "date": "2026-11-06",
     "headline": "Bank of England Hikes Rates, Warns Inflation Near 5%",
     "image_subject": "Plain gold bars with blank unmarked surfaces, the Bank of England headquarters architectural facade alongside British pound banknotes, and a single sideways-pointing arrow indicating mixed market conditions.",
@@ -838,5 +831,12 @@
     "image_subject": "Plain gold bars with blank unmarked surfaces placed alongside an ornamental sovereign bond certificate and a downward-sloping yield trajectory display, accompanied by a single horizontal sideways-pointing arrow.",
     "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
     "alert": false
+  },
+  {
+    "date": "2026-12-22",
+    "headline": "Iran Blames US for Deadly Drone Strike in Southern Iraq",
+    "image_subject": "Plain gold bars with blank unmarked surfaces set against a surveillance drone silhouette hovering over an arid desert topography, accompanied by a single upward-pointing arrow indicating bullish safe-haven momentum.",
+    "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+    "alert": true
   }
 ]
