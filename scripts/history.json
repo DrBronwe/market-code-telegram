@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-11-04",
-    "headline": "Investors Rush To Gold As US Dollar Tanks After Midterms",
-    "image_subject": "Plain gold bars with blank unmarked surfaces, the Federal Reserve building facade alongside a US dollar banknote, and a single upward-pointing arrow indicating bullish market movement.",
-    "link": "https://finance.yahoo.com/markets/commodities/articles/investors-rushing-gold-us-dollar-171949355.html?.tsrc=rss",
-    "alert": true
-  },
-  {
-    "date": "2026-11-04",
     "headline": "Gold Rallies Past USD 4,000 as Dollar Slips After Midterms",
     "image_subject": "Plain gold bars with blank unmarked surfaces, a United States dollar banknote alongside a political election ballot box, and a single upward-pointing arrow indicating bullish market movement.",
     "link": "https://finance.yahoo.com/markets/article/gold-and-bitcoin-were-2026s-worst-assets--the-midterms-just-gave-them-a-pulse-174344496.html?.tsrc=rss",
@@ -837,6 +830,13 @@
     "headline": "Crimean Bridge Strikes Halt Rail Traffic, Raising Geopolitical Tensions",
     "image_subject": "Plain gold bars with blank unmarked surfaces positioned in the foreground beside a stylized long railway bridge crossing open water, accompanied by a single upward-pointing arrow indicating bullish safe-haven momentum.",
     "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+    "alert": true
+  },
+  {
+    "date": "2026-12-22",
+    "headline": "Gold Prices Hold Losses as Rising Oil Fuels Inflation Concerns",
+    "image_subject": "Plain gold bars with blank unmarked surfaces beside an industrial petroleum oil rig installation and a rising energy price chart, accompanied by a single downward-pointing arrow indicating bearish market pressure.",
+    "link": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-hold-losses-rising-013158506.html?.tsrc=rss",
     "alert": true
   }
 ]
