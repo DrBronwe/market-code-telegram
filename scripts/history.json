@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-11-04",
-    "headline": "Gold Rallies Past USD 4,000 as Dollar Slips After Midterms",
-    "image_subject": "Plain gold bars with blank unmarked surfaces, a United States dollar banknote alongside a political election ballot box, and a single upward-pointing arrow indicating bullish market movement.",
-    "link": "https://finance.yahoo.com/markets/article/gold-and-bitcoin-were-2026s-worst-assets--the-midterms-just-gave-them-a-pulse-174344496.html?.tsrc=rss",
-    "alert": true
-  },
-  {
-    "date": "2026-11-04",
     "headline": "Euro Zone Inflation Hits 4% as Looming Rate Hike Pressures Yields",
     "image_subject": "Plain gold bars with blank unmarked surfaces, the European Central Bank headquarters building facade, and a single sideways-pointing arrow indicating mixed market conditions.",
     "link": "https://www.cnbc.com/2026/11/04/euro-zone-cpi-inflation-october-ecb-rate-hike.html",
@@ -837,6 +830,13 @@
     "headline": "Gold Prices Hold Losses as Rising Oil Fuels Inflation Concerns",
     "image_subject": "Plain gold bars with blank unmarked surfaces beside an industrial petroleum oil rig installation and a rising energy price chart, accompanied by a single downward-pointing arrow indicating bearish market pressure.",
     "link": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-hold-losses-rising-013158506.html?.tsrc=rss",
+    "alert": true
+  },
+  {
+    "date": "2026-12-22",
+    "headline": "Gold Extends Slide as Rate Hike Expectations Weigh",
+    "image_subject": "Plain gold bars with blank unmarked surfaces set beside a classical federal reserve building facade and a falling precious metals price chart, accompanied by a single downward-pointing arrow indicating bearish market pressure.",
+    "link": "https://247wallst.com/investing/2026/12/22/gold-prices-today-what-investors-need-to-know-about-golds-latest-move-4/?.tsrc=rss",
     "alert": true
   }
 ]
