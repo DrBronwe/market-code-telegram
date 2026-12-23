@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-11-06",
-    "headline": "Fed's Daly Warns of High Inflation and Rate Hike Risks",
-    "image_subject": "Plain gold bars with blank unmarked surfaces, the Federal Reserve building facade alongside a United States dollar banknote and a single downward-pointing arrow indicating bearish market pressure.",
-    "link": "https://www.cnbc.com/2026/11/06/fed-daly-interest-rates-inflation.html",
-    "alert": true
-  },
-  {
-    "date": "2026-11-06",
     "headline": "Gold Hovers Above $4,000 Ahead of October Jobs Report",
     "image_subject": "Plain gold bars with blank unmarked surfaces, a United States Department of Labor statistical employment data report alongside a single sideways-pointing arrow indicating mixed market conditions.",
     "link": "https://www.cnbc.com/2026/11/05/october-jobs-report-preview.html",
@@ -837,6 +830,13 @@
     "headline": "Gold Prices Hold Near Recent Lows Amid Inflation and Fed Concerns",
     "image_subject": "Plain gold bars with blank unmarked surfaces set beside an industrial petroleum oil rig installation and a classical federal reserve building facade, accompanied by a single downward-pointing arrow indicating bearish market pressure.",
     "link": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-hold-near-recent-024520092.html?.tsrc=rss",
+    "alert": true
+  },
+  {
+    "date": "2026-12-23",
+    "headline": "Core Inflation Hits Three-Year High as Gold Pressured",
+    "image_subject": "Plain gold bars with blank unmarked surfaces set beside a classical federal reserve building facade and a rising consumer price index chart, accompanied by a single downward-pointing arrow indicating bearish market pressure.",
+    "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
     "alert": true
   }
 ]

@@ -1,5 +1,16 @@
 [
   {
+    "slug": "2026-12-23-core-inflation-hits-three-year-high-as-gold-pressured",
+    "date": "2026-12-23",
+    "headline": "Core Inflation Hits Three-Year High as Gold Pressured",
+    "teaser": "Core inflation accelerates to a three-year high according to the Fed's preferred measure, while spot gold falls 0.3 percent. This hot inflation report adds pressure on gold as investors weigh potential interest rate hikes.",
+    "headline_km": "អតិផរណាគោលឡើងដល់កម្រិតខ្ពស់បំផុតក្នុងរយៈពេល៣ឆ្នាំ ខណៈតម្លៃមាសទទួលសម្ពាធ",
+    "teaser_km": "អតិផរណាគោលបានកើនឡើងដល់កម្រិតខ្ពស់បំផុតក្នុងរយៈពេល៣ឆ្នាំ ខណៈតម្លៃមាសធ្លាក់ចុះ០.៣ភាគរយ។ ទិន្នន័យអតិផរណាក្តៅនេះបង្កើនសម្ពាធលើមាស ខណៈអ្នកជួញដូរថ្លឹងថ្លែងពីលទ្ធភាពនៃការដំឡើងអត្រាការប្រាក់បន្ថែមទៀត។",
+    "impact": "bearish",
+    "source_name": "Economy",
+    "source_url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+  },
+  {
     "slug": "2026-12-23-gold-prices-hold-near-recent-lows-amid-inflation-and-fed-concerns",
     "date": "2026-12-23",
     "headline": "Gold Prices Hold Near Recent Lows Amid Inflation and Fed Concerns",
@@ -2187,16 +2198,5 @@
     "impact": "bullish",
     "source_name": "BBC News",
     "source_url": "https://www.bbc.co.uk/news/articles/cqwyrnwd9dw1o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "slug": "2026-10-15-central-bank-buying-and-record-etf-inflows-support-gold",
-    "date": "2026-10-15",
-    "headline": "Central Bank Buying and Record ETF Inflows Support Gold",
-    "teaser": "Record inflows into gold ETFs and continued central bank buying are providing solid demand support. These structural flows help shield gold against persistent near-term market headwinds.",
-    "headline_km": "ការទិញពីធនាគារកណ្តាល និងលំហូរមូលនិធិ ETF ជួយគាំទ្រតម្រូវការមាស",
-    "teaser_km": "លំហូរទុនវិនិយោគកម្រិតកំណត់ត្រាចូលក្នុងមូលនិធិ ETF និងការបន្តទិញពីធនាគារកណ្តាល កំពុងជួយគាំទ្រដល់តម្រូវការមាសយ៉ាងរឹងមាំ។ កត្តាទាំងនេះដើរតួជាការការពារដ៏សំខាន់សម្រាប់ទីផ្សារមាស ទោះបីជាមានសម្ពាធតម្លៃក្នុងរយៈពេលខ្លីក៏ដោយ។",
-    "impact": "bullish",
-    "source_name": "Yahoo! Finance: GC=F News",
-    "source_url": "https://finance.yahoo.com/markets/commodities/articles/zacks-analyst-blog-highlights-gld-114000046.html?.tsrc=rss"
   }
 ]
