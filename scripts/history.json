@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-11-06",
-    "headline": "Gold Hovers Above $4,000 Ahead of October Jobs Report",
-    "image_subject": "Plain gold bars with blank unmarked surfaces, a United States Department of Labor statistical employment data report alongside a single sideways-pointing arrow indicating mixed market conditions.",
-    "link": "https://www.cnbc.com/2026/11/05/october-jobs-report-preview.html",
-    "alert": true
-  },
-  {
-    "date": "2026-11-06",
     "headline": "Average US Jobless Duration Hits Decade High in October",
     "image_subject": "Plain gold bars with blank unmarked surfaces, an hourglass measuring time beside an official employment office building facade, and a single upward-pointing arrow indicating bullish market momentum.",
     "link": "https://www.cnbc.com/2026/11/06/long-term-unemployment-october-jobs-report.html",
@@ -837,6 +830,13 @@
     "headline": "Core Inflation Hits Three-Year High as Gold Pressured",
     "image_subject": "Plain gold bars with blank unmarked surfaces set beside a classical federal reserve building facade and a rising consumer price index chart, accompanied by a single downward-pointing arrow indicating bearish market pressure.",
     "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+    "alert": true
+  },
+  {
+    "date": "2026-12-23",
+    "headline": "Gold Drops to $3,586 as Annual Plunge Exceeds 16%",
+    "image_subject": "Plain gold bars with blank unmarked surfaces positioned beside a cracked stone calendar block marking a year transition, accompanied by a single downward-pointing arrow.",
+    "link": "https://firstformoney.com/gold-prices-have-plunged-more-than-2000-an-ounce-from-record-high-could-they-recover-in-2027/?.tsrc=rss",
     "alert": true
   }
 ]
