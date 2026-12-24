@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-11-09",
-    "headline": "Hot Inflation and Fed Speeches Put Rate Hikes in Focus",
-    "image_subject": "Plain gold bars with blank unmarked surfaces, the Federal Reserve building facade alongside a consumer price index statistical inflation report document, and a single sideways-pointing arrow indicating mixed market conditions.",
-    "link": "https://www.marketwatch.com/story/hot-u-s-inflation-hasnt-cooled-off-rising-consumer-prices-to-keep-fed-rate-hike-on-track-926c44b0?mod=mw_rss_topstories",
-    "alert": true
-  },
-  {
-    "date": "2026-11-09",
     "headline": "China October Wholesale Inflation Hits 5.7% as Consumer Measure Slows",
     "image_subject": "Plain gold bars with blank unmarked surfaces, an industrial factory complex with shipping cargo containers representing Chinese wholesale manufacturing, and a single sideways-pointing arrow indicating mixed market conditions.",
     "link": "https://www.cnbc.com/2026/11/09/china-wholesale-inflation-rises-consumer.html",
@@ -837,6 +830,13 @@
     "headline": "US and China Extend Bilateral Trade Truce by Six Months",
     "image_subject": "Plain gold bars with blank unmarked surfaces set alongside stylized international shipping cargo containers and a bilateral trade document, accompanied by a single horizontal sideways-pointing arrow.",
     "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+    "alert": true
+  },
+  {
+    "date": "2026-12-24",
+    "headline": "Ukraine Truce Largely Holds as Leaders Consider Ceasefire Extension",
+    "image_subject": "Plain gold bars with blank unmarked surfaces placed beside an opened military barrier checkpoint and a diplomatic negotiation table, accompanied by a single downward-pointing arrow.",
+    "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
     "alert": true
   }
 ]
