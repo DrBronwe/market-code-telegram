@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-11-09",
-    "headline": "Gold Rebounds Above $4,120 Despite Looming Fed Tightening Bets",
-    "image_subject": "A trading terminal display showing abstract financial charts alongside plain gold bars with blank unmarked surfaces, accompanied by a single upward-pointing arrow indicating bullish market movement.",
-    "link": "https://finance.yahoo.com/markets/commodities/articles/gold-rebounds-above-4-100-014644409.html?.tsrc=rss",
-    "alert": true
-  },
-  {
-    "date": "2026-11-09",
     "headline": "Gold Steady After October Jobs Report Shows Mixed Momentum",
     "image_subject": "Plain gold bars with blank unmarked surfaces, a United States Department of Labor statistical employment data report alongside a United States dollar banknote, and a single sideways-pointing arrow indicating mixed market conditions.",
     "link": "https://finance.yahoo.com/personal-finance/investing/article/gold-prices-today-monday-november-9-2026-gold-prices-steady-following-oct-jobs-report-122630382.html?.tsrc=rss",
@@ -837,6 +830,13 @@
     "headline": "Gold Prices Mixed as U.S. Spending and Fed Outlook Weigh",
     "image_subject": "Plain gold bars with blank unmarked surfaces set beside a classical federal reserve building facade and a rising consumer price index chart, accompanied by a single horizontal sideways-pointing arrow.",
     "link": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-mixed-u-spending-040802181.html?.tsrc=rss",
+    "alert": true
+  },
+  {
+    "date": "2026-12-24",
+    "headline": "Major Banks Forecast Higher Gold Prices Amid Rising Government Deficits",
+    "image_subject": "Plain gold bars with blank unmarked surfaces set beside a classical government treasury building facade and a rising national debt chart, accompanied by a single upward-pointing arrow indicating bullish momentum.",
+    "link": "https://uk.finance.yahoo.com/news/banks-predict-jump-gold-price-100000669.html?.tsrc=rss",
     "alert": true
   }
 ]
