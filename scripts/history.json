@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-11-09",
-    "headline": "China October Wholesale Inflation Hits 5.7% as Consumer Measure Slows",
-    "image_subject": "Plain gold bars with blank unmarked surfaces, an industrial factory complex with shipping cargo containers representing Chinese wholesale manufacturing, and a single sideways-pointing arrow indicating mixed market conditions.",
-    "link": "https://www.cnbc.com/2026/11/09/china-wholesale-inflation-rises-consumer.html",
-    "alert": true
-  },
-  {
     "date": "2026-11-10",
     "headline": "US October CPI Expected to Show 0.3% Headline Increase",
     "image_subject": "Plain gold bars with blank unmarked surfaces beside a magnifying glass resting on an economic price index ledger, with a single horizontal sideways-pointing arrow.",
@@ -838,5 +831,12 @@
     "image_subject": "Plain gold bars with blank unmarked surfaces placed beside an opened military barrier checkpoint and a diplomatic negotiation table, accompanied by a single downward-pointing arrow.",
     "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
     "alert": true
+  },
+  {
+    "date": "2026-12-24",
+    "headline": "U.S. Diesel Drops Below $5 Easing Inflation Fears",
+    "image_subject": "Plain gold bars with blank unmarked surfaces positioned beside large cylindrical fuel storage tanks and a retail fuel pump nozzle, accompanied by a single horizontal sideways-pointing arrow indicating mixed market impact.",
+    "link": "https://www.marketwatch.com/story/diesel-drops-below-5-a-gallon-for-the-first-time-since-the-summer-easing-inflation-fears-f2ba2f20?mod=mw_rss_topstories",
+    "alert": false
   }
 ]
