@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-11-09",
-    "headline": "Gold Steady After October Jobs Report Shows Mixed Momentum",
-    "image_subject": "Plain gold bars with blank unmarked surfaces, a United States Department of Labor statistical employment data report alongside a United States dollar banknote, and a single sideways-pointing arrow indicating mixed market conditions.",
-    "link": "https://finance.yahoo.com/personal-finance/investing/article/gold-prices-today-monday-november-9-2026-gold-prices-steady-following-oct-jobs-report-122630382.html?.tsrc=rss",
-    "alert": true
-  },
-  {
-    "date": "2026-11-09",
     "headline": "Hot Inflation and Fed Speeches Put Rate Hikes in Focus",
     "image_subject": "Plain gold bars with blank unmarked surfaces, the Federal Reserve building facade alongside a consumer price index statistical inflation report document, and a single sideways-pointing arrow indicating mixed market conditions.",
     "link": "https://www.marketwatch.com/story/hot-u-s-inflation-hasnt-cooled-off-rising-consumer-prices-to-keep-fed-rate-hike-on-track-926c44b0?mod=mw_rss_topstories",
@@ -837,6 +830,13 @@
     "headline": "Major Banks Forecast Higher Gold Prices Amid Rising Government Deficits",
     "image_subject": "Plain gold bars with blank unmarked surfaces set beside a classical government treasury building facade and a rising national debt chart, accompanied by a single upward-pointing arrow indicating bullish momentum.",
     "link": "https://uk.finance.yahoo.com/news/banks-predict-jump-gold-price-100000669.html?.tsrc=rss",
+    "alert": true
+  },
+  {
+    "date": "2026-12-24",
+    "headline": "US and China Extend Bilateral Trade Truce by Six Months",
+    "image_subject": "Plain gold bars with blank unmarked surfaces set alongside stylized international shipping cargo containers and a bilateral trade document, accompanied by a single horizontal sideways-pointing arrow.",
+    "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
     "alert": true
   }
 ]
