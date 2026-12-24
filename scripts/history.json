@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-11-06",
-    "headline": "Average US Jobless Duration Hits Decade High in October",
-    "image_subject": "Plain gold bars with blank unmarked surfaces, an hourglass measuring time beside an official employment office building facade, and a single upward-pointing arrow indicating bullish market momentum.",
-    "link": "https://www.cnbc.com/2026/11/06/long-term-unemployment-october-jobs-report.html",
-    "alert": true
-  },
-  {
     "date": "2026-11-09",
     "headline": "Gold Rebounds Above $4,120 Despite Looming Fed Tightening Bets",
     "image_subject": "A trading terminal display showing abstract financial charts alongside plain gold bars with blank unmarked surfaces, accompanied by a single upward-pointing arrow indicating bullish market movement.",
@@ -837,6 +830,13 @@
     "headline": "Gold Drops to $3,586 as Annual Plunge Exceeds 16%",
     "image_subject": "Plain gold bars with blank unmarked surfaces positioned beside a cracked stone calendar block marking a year transition, accompanied by a single downward-pointing arrow.",
     "link": "https://firstformoney.com/gold-prices-have-plunged-more-than-2000-an-ounce-from-record-high-could-they-recover-in-2027/?.tsrc=rss",
+    "alert": true
+  },
+  {
+    "date": "2026-12-24",
+    "headline": "Gold Prices Mixed as U.S. Spending and Fed Outlook Weigh",
+    "image_subject": "Plain gold bars with blank unmarked surfaces set beside a classical federal reserve building facade and a rising consumer price index chart, accompanied by a single horizontal sideways-pointing arrow.",
+    "link": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-mixed-u-spending-040802181.html?.tsrc=rss",
     "alert": true
   }
 ]
