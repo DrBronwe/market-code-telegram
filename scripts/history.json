@@ -2,13 +2,6 @@
   {
     "date": "2026-11-10",
     "headline": "Hot US October CPI Rise Complicates Federal Reserve Policy",
-    "image_subject": "Plain gold bars with blank unmarked surfaces, the Federal Reserve building facade alongside a consumer price index statistical inflation report document, and a single downward-pointing arrow indicating bearish market pressure.",
-    "link": "https://www.cnbc.com/2026/11/10/cpi-inflation-report-october-2026.html",
-    "alert": true
-  },
-  {
-    "date": "2026-11-10",
-    "headline": "Hot US October CPI Rise Complicates Federal Reserve Policy",
     "image_subject": "Plain gold bars with blank unmarked surfaces, the Federal Reserve building facade alongside a consumer price index statistical inflation report document, and a single sideways-pointing arrow indicating mixed market conditions.",
     "link": "https://www.bls.gov/bls/",
     "alert": true
@@ -837,6 +830,13 @@
     "headline": "Gold Shines as Debt and Central Bank Buying Return Focus",
     "image_subject": "Plain gold bars with blank unmarked surfaces set beside a classical government treasury building facade and an official central bank bullion vault doorway, accompanied by a single upward-pointing arrow indicating bullish momentum.",
     "link": "https://finance.yahoo.com/markets/commodities/articles/gold-stocks-investors-screening-newmont-191320039.html?.tsrc=rss",
+    "alert": true
+  },
+  {
+    "date": "2026-12-25",
+    "headline": "Gold Heads for Worst Year Since 2013 on Fed Rate Hikes",
+    "image_subject": "Plain gold bars with blank unmarked surfaces set beside a classical federal reserve building facade and a falling precious metals price chart, accompanied by a single downward-pointing arrow indicating bearish market pressure.",
+    "link": "https://www.marketbeat.com/articles/gold-is-heading-for-its-worst-year-since-2013-2-ways-to-play-it-in-2027/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
     "alert": true
   }
 ]
