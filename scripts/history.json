@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-11-12",
-    "headline": "Gold Slips Below USD 4,000 Amid Hawkish Fed Expectations",
-    "image_subject": "Plain gold bars with blank unmarked surfaces, the Federal Reserve building facade alongside a United States dollar banknote and a single downward-pointing arrow indicating bearish market pressure.",
-    "link": "https://finance.yahoo.com/markets/commodities/articles/gold-clings-below-4-000-014114232.html?.tsrc=rss",
-    "alert": true
-  },
-  {
-    "date": "2026-11-12",
     "headline": "Trump Rejects Iran Deal as War Concerns Stir Markets",
     "image_subject": "Plain gold bars with blank unmarked surfaces, an offshore oil tanker vessel sailing through a narrow maritime strait, and a single upward-pointing arrow indicating bullish safe-haven momentum.",
     "link": "https://www.cnbc.com/2026/11/12/oil-prices-jump-after-trump-says-no-iran-deal-needed-weve-got-their-strait.html",
@@ -837,6 +830,13 @@
     "headline": "Gold and Bitcoin Slide Despite U.S. Strikes on Cuba",
     "image_subject": "Plain gold bars with blank unmarked surfaces set beside a classical map of the Caribbean region and a military tactical airstrike target graphic, accompanied by a single downward-pointing arrow indicating bearish market pressure.",
     "link": "http://videos.coindesk.com/previews/RCPnDKLw?.tsrc=rss",
+    "alert": true
+  },
+  {
+    "date": "2026-12-28",
+    "headline": "Trump Calls Fed Biggest Enemy and Demands Lower Rates",
+    "image_subject": "Plain gold bars with blank unmarked surfaces set beside a classical central bank building facade and an executive presidential podium, accompanied by a single horizontal sideways-pointing arrow.",
+    "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
     "alert": true
   }
 ]
