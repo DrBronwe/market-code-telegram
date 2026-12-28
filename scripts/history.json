@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-11-11",
-    "headline": "Fed Official Goolsbee Calls October Inflation Report Disturbing",
-    "image_subject": "Plain gold bars with blank unmarked surfaces, the Federal Reserve building facade alongside a consumer price index statistical inflation report document, and a single downward-pointing arrow indicating bearish market pressure.",
-    "link": "https://www.cnbc.com/2026/11/11/goolsbee-october-inflation-fed-rates-disturbing-distressing.html",
-    "alert": true
-  },
-  {
     "date": "2026-11-12",
     "headline": "Gold Slips Below USD 4,000 Amid Hawkish Fed Expectations",
     "image_subject": "Plain gold bars with blank unmarked surfaces, the Federal Reserve building facade alongside a United States dollar banknote and a single downward-pointing arrow indicating bearish market pressure.",
@@ -837,6 +830,13 @@
     "headline": "Gold Slides After US Airstrikes on Cuba Trigger Market Shifts",
     "image_subject": "Plain gold bars with blank unmarked surfaces set beside a classical map of the Caribbean region and a military tactical airstrike target graphic, accompanied by a single downward-pointing arrow indicating bearish market pressure.",
     "link": "https://finance.yahoo.com/personal-finance/investing/article/gold-prices-today-monday-december-28-2026-gold-prices-down-significantly-following-airstrikes-on-cuba-145844423.html?.tsrc=rss",
+    "alert": true
+  },
+  {
+    "date": "2026-12-28",
+    "headline": "Gold and Bitcoin Slide Despite U.S. Strikes on Cuba",
+    "image_subject": "Plain gold bars with blank unmarked surfaces set beside a classical map of the Caribbean region and a military tactical airstrike target graphic, accompanied by a single downward-pointing arrow indicating bearish market pressure.",
+    "link": "http://videos.coindesk.com/previews/RCPnDKLw?.tsrc=rss",
     "alert": true
   }
 ]
