@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-11-11",
-    "headline": "Gold Steadies Above $4,040 as Fed Tightening Bets Rise",
-    "image_subject": "Plain gold bars with blank unmarked surfaces beside a massive bank vault steel door and a single horizontal sideways-pointing arrow indicating mixed market conditions.",
-    "link": "https://finance.yahoo.com/markets/commodities/articles/gold-steadies-near-4-035-012746424.html?.tsrc=rss",
-    "alert": true
-  },
-  {
-    "date": "2026-11-11",
     "headline": "Russia-Ukraine Security Talks Conclude in Abu Dhabi Without Breakthrough",
     "image_subject": "Plain gold bars with blank unmarked surfaces beside a diplomatic negotiation table and international treaties, accompanied by a single upward-pointing arrow indicating bullish safe-haven momentum.",
     "link": "https://www.bbc.co.uk/news/articles/ck792we7zrz4o?at_medium=RSS&at_campaign=rss",
@@ -838,5 +831,12 @@
     "image_subject": "Plain gold bars with blank unmarked surfaces set beside stacks of fanned US dollar banknotes and a mechanical balancing scale, accompanied by a single horizontal sideways-pointing arrow.",
     "link": "https://finance.yahoo.com/markets/commodities/articles/gold-softer-dollar-3-funds-120912193.html?.tsrc=rss",
     "alert": false
+  },
+  {
+    "date": "2026-12-28",
+    "headline": "Gold Slips as Fed Rate Hike Bets and Firm Dollar Weigh",
+    "image_subject": "Plain gold bars with blank unmarked surfaces set beside a classical federal reserve building facade and a rising us dollar banknotes stack, accompanied by a single downward-pointing arrow indicating bearish market pressure.",
+    "link": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-slip-fed-rate-020858330.html?.tsrc=rss",
+    "alert": true
   }
 ]
