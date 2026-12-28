@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-11-11",
-    "headline": "Russia-Ukraine Security Talks Conclude in Abu Dhabi Without Breakthrough",
-    "image_subject": "Plain gold bars with blank unmarked surfaces beside a diplomatic negotiation table and international treaties, accompanied by a single upward-pointing arrow indicating bullish safe-haven momentum.",
-    "link": "https://www.bbc.co.uk/news/articles/ck792we7zrz4o?at_medium=RSS&at_campaign=rss",
-    "alert": true
-  },
-  {
-    "date": "2026-11-11",
     "headline": "Fed Official Goolsbee Calls October Inflation Report Disturbing",
     "image_subject": "Plain gold bars with blank unmarked surfaces, the Federal Reserve building facade alongside a consumer price index statistical inflation report document, and a single downward-pointing arrow indicating bearish market pressure.",
     "link": "https://www.cnbc.com/2026/11/11/goolsbee-october-inflation-fed-rates-disturbing-distressing.html",
@@ -837,6 +830,13 @@
     "headline": "Gold Slips as Fed Rate Hike Bets and Firm Dollar Weigh",
     "image_subject": "Plain gold bars with blank unmarked surfaces set beside a classical federal reserve building facade and a rising us dollar banknotes stack, accompanied by a single downward-pointing arrow indicating bearish market pressure.",
     "link": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-slip-fed-rate-020858330.html?.tsrc=rss",
+    "alert": true
+  },
+  {
+    "date": "2026-12-28",
+    "headline": "Gold Slides After US Airstrikes on Cuba Trigger Market Shifts",
+    "image_subject": "Plain gold bars with blank unmarked surfaces set beside a classical map of the Caribbean region and a military tactical airstrike target graphic, accompanied by a single downward-pointing arrow indicating bearish market pressure.",
+    "link": "https://finance.yahoo.com/personal-finance/investing/article/gold-prices-today-monday-december-28-2026-gold-prices-down-significantly-following-airstrikes-on-cuba-145844423.html?.tsrc=rss",
     "alert": true
   }
 ]
