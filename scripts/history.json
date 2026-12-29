@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-11-13",
-    "headline": "Gold Rebounds Above $3,900 as Weekly Losses Persist",
-    "image_subject": "Plain gold bars with blank unmarked surfaces, the United States Department of the Treasury building facade alongside a United States dollar banknote, and a single upward-pointing arrow indicating a rebound in market price.",
-    "link": "https://finance.yahoo.com/markets/commodities/articles/gold-languishes-near-13-month-013344008.html?.tsrc=rss",
-    "alert": true
-  },
-  {
-    "date": "2026-11-13",
     "headline": "Gold Slides As Inflation Concerns And Rate Hike Fears Grow",
     "image_subject": "Plain gold bars with blank unmarked surfaces, the Federal Reserve building facade alongside a consumer price index statistical inflation report document, and a single downward-pointing arrow indicating bearish market pressure.",
     "link": "https://www.cnbc.com/2026/11/13/chicago-feds-goolsbee-says-central-bank-has-definitely-got-work-to-do-on-inflation.html",
@@ -837,6 +830,13 @@
     "headline": "UBS Targets $5,000 Gold by 2027 Pending Fed Pause",
     "image_subject": "Plain gold bars with blank unmarked surfaces set beside a large silver ingot and an investment projection chart, accompanied by a single upward-pointing arrow.",
     "link": "https://www.proactiveinvestors.com/companies/news/1104077/leading-bank-sticks-to-5-000-gold-target-and-tips-silver-to-do-even-better-in-2027-1104077.html?.tsrc=rss",
+    "alert": true
+  },
+  {
+    "date": "2026-12-29",
+    "headline": "US 10-Year Treasury Yield Tops 5% Amid Rising Debt",
+    "image_subject": "Plain gold bars with blank unmarked surfaces set beside an oversized government bond certificate document and a debt gauge meter, accompanied by a single downward-pointing arrow.",
+    "link": "http://videos.coindesk.com/previews/vOoJppRq?.tsrc=rss",
     "alert": true
   }
 ]
