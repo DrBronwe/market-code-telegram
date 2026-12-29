@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-11-12",
-    "headline": "Trump Rejects Iran Deal as War Concerns Stir Markets",
-    "image_subject": "Plain gold bars with blank unmarked surfaces, an offshore oil tanker vessel sailing through a narrow maritime strait, and a single upward-pointing arrow indicating bullish safe-haven momentum.",
-    "link": "https://www.cnbc.com/2026/11/12/oil-prices-jump-after-trump-says-no-iran-deal-needed-weve-got-their-strait.html",
-    "alert": true
-  },
-  {
-    "date": "2026-11-12",
     "headline": "Gold Prices Plunge as Fed Rate Hike Fears Intensify",
     "image_subject": "Plain gold bars with blank unmarked surfaces, the Federal Reserve building facade alongside a United States dollar banknote, and a single downward-pointing arrow indicating bearish market pressure.",
     "link": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-plunge-fed-rate-194427220.html?.tsrc=rss",
@@ -837,6 +830,13 @@
     "headline": "Trump Calls Fed Biggest Enemy and Demands Lower Rates",
     "image_subject": "Plain gold bars with blank unmarked surfaces set beside a classical central bank building facade and an executive presidential podium, accompanied by a single horizontal sideways-pointing arrow.",
     "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+    "alert": true
+  },
+  {
+    "date": "2026-12-29",
+    "headline": "Gold Edges Higher as Geopolitical Risks Clash With Fed Bets",
+    "image_subject": "Plain gold bars with blank unmarked surfaces set beside a globe showing geopolitical tension borders and an antique nautical compass, accompanied by a single horizontal sideways-pointing arrow indicating mixed market forces.",
+    "link": "https://finance.yahoo.com/markets/commodities/articles/gold-edges-higher-amid-geopolitical-021935503.html?.tsrc=rss",
     "alert": true
   }
 ]
