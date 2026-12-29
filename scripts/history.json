@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-11-12",
-    "headline": "Gold Prices Plunge as Fed Rate Hike Fears Intensify",
-    "image_subject": "Plain gold bars with blank unmarked surfaces, the Federal Reserve building facade alongside a United States dollar banknote, and a single downward-pointing arrow indicating bearish market pressure.",
-    "link": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-plunge-fed-rate-194427220.html?.tsrc=rss",
-    "alert": true
-  },
-  {
     "date": "2026-11-13",
     "headline": "Gold Rebounds Above $3,900 as Weekly Losses Persist",
     "image_subject": "Plain gold bars with blank unmarked surfaces, the United States Department of the Treasury building facade alongside a United States dollar banknote, and a single upward-pointing arrow indicating a rebound in market price.",
@@ -837,6 +830,13 @@
     "headline": "Gold Edges Higher as Geopolitical Risks Clash With Fed Bets",
     "image_subject": "Plain gold bars with blank unmarked surfaces set beside a globe showing geopolitical tension borders and an antique nautical compass, accompanied by a single horizontal sideways-pointing arrow indicating mixed market forces.",
     "link": "https://finance.yahoo.com/markets/commodities/articles/gold-edges-higher-amid-geopolitical-021935503.html?.tsrc=rss",
+    "alert": true
+  },
+  {
+    "date": "2026-12-29",
+    "headline": "UBS Targets $5,000 Gold by 2027 Pending Fed Pause",
+    "image_subject": "Plain gold bars with blank unmarked surfaces set beside a large silver ingot and an investment projection chart, accompanied by a single upward-pointing arrow.",
+    "link": "https://www.proactiveinvestors.com/companies/news/1104077/leading-bank-sticks-to-5-000-gold-target-and-tips-silver-to-do-even-better-in-2027-1104077.html?.tsrc=rss",
     "alert": true
   }
 ]
