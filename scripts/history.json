@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-11-13",
-    "headline": "Strong Dollar and Rate Hike Expectations Pressure Gold Prices",
-    "image_subject": "Plain gold bars with blank unmarked surfaces, a United States dollar banknote alongside a single downward-pointing arrow indicating bearish market pressure.",
-    "link": "https://finance.yahoo.com/markets/commodities/articles/strong-dollar-rate-hike-bets-213244314.html?.tsrc=rss",
-    "alert": true
-  },
-  {
     "date": "2026-11-16",
     "headline": "Gold Extends Losses Below USD 3,900 on Dollar and Fed Bets",
     "image_subject": "Plain gold bars with blank unmarked surfaces, the Federal Reserve building facade alongside a United States dollar banknote, and a single downward-pointing arrow indicating bearish market pressure.",
@@ -838,5 +831,12 @@
     "image_subject": "Plain gold bars with blank unmarked surfaces placed beside an illuminated foreign exchange rate electronic board showing currency symbols, with a single downward-pointing arrow indicating bearish market pressure.",
     "link": "https://www.barchart.com/story/news/9469953/weak-stocks-and-higher-bond-yields-boost-the-dollar-and-weigh-on-gold?.tsrc=rss",
     "alert": true
+  },
+  {
+    "date": "2026-12-30",
+    "headline": "Fed Dovish Pivot Projected Sooner as Policy Easing Looms",
+    "image_subject": "Plain gold bars with blank unmarked surfaces set beside a financial policy roadmap document showing an interest rate pathway graphic, accompanied by a single upward-pointing arrow indicating bullish potential.",
+    "link": "https://www.marketwatch.com/story/the-fed-may-be-finished-hiking-sooner-than-markets-think-why-this-strategist-sees-a-dovish-pivot-coming-ef6173a3?mod=mw_rss_topstories",
+    "alert": false
   }
 ]
