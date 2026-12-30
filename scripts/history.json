@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-11-16",
-    "headline": "Orezone Revenue Surges on Record Gold Output",
-    "image_subject": "Plain gold bars with blank unmarked surfaces beside a large open pit industrial mining extraction facility and heavy excavating machinery, accompanied by a single horizontal sideways-pointing arrow indicating mixed market conditions.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/orezone-revenue-more-triples-record-225609453.html?.tsrc=rss",
-    "alert": false
-  },
-  {
     "date": "2026-11-17",
     "headline": "Fed Rate Hike Bets Hit Gold, Bitcoin, and Stocks",
     "image_subject": "Plain gold bars with blank unmarked surfaces, the Federal Reserve building facade alongside a digital cryptocurrency token graphic and a single downward-pointing arrow indicating bearish market pressure.",
@@ -837,6 +830,13 @@
     "headline": "US CPI and Payrolls Drop as Key Indicators Cool",
     "image_subject": "Plain gold bars with blank unmarked surfaces positioned beside a digital clipboard displaying statistical employment graphs and price index charts, accompanied by a single upward-pointing arrow.",
     "link": "https://www.bls.gov/bls/",
+    "alert": true
+  },
+  {
+    "date": "2026-12-30",
+    "headline": "Gold Breaks Below $3,600 as Dollar and Fed Expectations Weigh",
+    "image_subject": "Plain gold bars with blank unmarked surfaces set beside an antique financial pressure gauge and a heavy maritime anchor, accompanied by a single downward-pointing arrow.",
+    "link": "https://finance.yahoo.com/personal-finance/investing/article/gold-price-today-wednesday-december-30-2026-gold-prices-dip-below-3600-on-strong-dollar-fed-expectations-144026133.html?.tsrc=rss",
     "alert": true
   }
 ]
