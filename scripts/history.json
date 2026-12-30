@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-11-16",
-    "headline": "University Hoards Bitcoin and Boosts Gold Bet",
-    "image_subject": "Plain gold bars with blank unmarked surfaces beside a digital cryptocurrency token graphic and an institutional university building facade, accompanied by a single upward-pointing arrow indicating bullish safe-haven momentum.",
-    "link": "https://www.thestreet.com/crypto/markets/this-390-year-old-university-is-quietly-betting-big-on-bitcoin-and-gold?.tsrc=rss",
-    "alert": false
-  },
-  {
-    "date": "2026-11-16",
     "headline": "Orezone Revenue Surges on Record Gold Output",
     "image_subject": "Plain gold bars with blank unmarked surfaces beside a large open pit industrial mining extraction facility and heavy excavating machinery, accompanied by a single horizontal sideways-pointing arrow indicating mixed market conditions.",
     "link": "https://finance.yahoo.com/markets/stocks/articles/orezone-revenue-more-triples-record-225609453.html?.tsrc=rss",
@@ -837,6 +830,13 @@
     "headline": "Fed Minutes Signal Aggressive Rate Hikes as Inflation Stalls",
     "image_subject": "Plain gold bars with blank unmarked surfaces set beside an official leather meeting binder containing policy transcripts and an official gavel, accompanied by a single downward-pointing arrow.",
     "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+    "alert": true
+  },
+  {
+    "date": "2026-12-30",
+    "headline": "US CPI and Payrolls Drop as Key Indicators Cool",
+    "image_subject": "Plain gold bars with blank unmarked surfaces positioned beside a digital clipboard displaying statistical employment graphs and price index charts, accompanied by a single upward-pointing arrow.",
+    "link": "https://www.bls.gov/bls/",
     "alert": true
   }
 ]

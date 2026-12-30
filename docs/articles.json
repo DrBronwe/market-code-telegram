@@ -1,5 +1,16 @@
 [
   {
+    "slug": "2026-12-30-us-cpi-and-payrolls-drop-as-key-indicators-cool",
+    "date": "2026-12-30",
+    "headline": "US CPI and Payrolls Drop as Key Indicators Cool",
+    "teaser": "Latest US economic indicators show November CPI fell 0.1% while payroll employment contracted by 6,000 jobs with unemployment at 4.0%. Softening inflation and declining payrolls reduce pressure for higher interest rates, offering potential upside support for gold.",
+    "headline_km": "សន្ទស្សន៍ CPI និងការងារសហរដ្ឋអាមេរិកធ្លាក់ចុះស្របពេលសូចនាករសេដ្ឋកិច្ចចុះត្រជាក់",
+    "teaser_km": "ទិន្នន័យសេដ្ឋកិច្ចសហរដ្ឋអាមេរិកចុងក្រោយបង្ហាញថា CPI ប្រចាំខែវិច្ឆិកាបានធ្លាក់ចុះ 0.1% ហើយការងារ payroll បានថយចុះ 6,000 កន្លែង ដោយអត្រាគ្មានការងារធ្វើស្ថិតនៅ 4.0%។ ការថយចុះនៃអតិផរណា និងការធ្លាក់ចុះនៃការងារកាត់បន្ថយសម្ពាធដំឡើងអត្រាការប្រាក់ ដែលផ្តល់ការគាំទ្រដល់តម្លៃមាស។",
+    "impact": "bullish",
+    "source_name": "Major Economic Indicators Latest Numbers",
+    "source_url": "https://www.bls.gov/bls/"
+  },
+  {
     "slug": "2026-12-30-fed-minutes-signal-aggressive-rate-hikes-as-inflation-stalls",
     "date": "2026-12-30",
     "headline": "Fed Minutes Signal Aggressive Rate Hikes as Inflation Stalls",
@@ -2187,16 +2198,5 @@
     "impact": "neutral",
     "source_name": "Yahoo! Finance: GC=F News",
     "source_url": "https://finance.yahoo.com/markets/commodities/articles/barrick-mining-b-earnings-rose-172743336.html?.tsrc=rss"
-  },
-  {
-    "slug": "2026-10-21-russia-signals-readiness-for-ukraine-peace-talks-involving-us",
-    "date": "2026-10-21",
-    "headline": "Russia Signals Readiness for Ukraine Peace Talks Involving US",
-    "teaser": "Russia announced it is ready to resume discussions with Ukraine and the US to end the conflict following high-level meetings. Any tangible easing of geopolitical tensions tends to reduce safe-haven demand for gold.",
-    "headline_km": "រុស្ស៊ីបង្ហាញការត្រៀមខ្លួនសម្រាប់កិច្ចចរចាសន្តិភាពអ៊ុយក្រែនជាមួយសហរដ្ឋអាមេរិក",
-    "teaser_km": "រុស្ស៊ីបានប្រកាសថាខ្លួនត្រៀមខ្លួនជាស្រេចដើម្បីបន្តកិច្ចពិភាក្សាជាមួយអ៊ុយក្រែននិងសហរដ្ឋអាមេរិកដើម្បីបញ្ចប់សង្គ្រាម។ ការថមថយនៃភាពតានតឹងភូមិសាស្ត្រនយោបាយជាធម្មតាកាត់បន្ថយតម្រូវការទិញមាសសម្រាប់ទ្រព្យសុវត្ថិភាព។",
-    "impact": "bearish",
-    "source_name": "BBC News",
-    "source_url": "https://www.bbc.co.uk/news/articles/cq3djn5nxx12o?at_medium=RSS&at_campaign=rss"
   }
 ]
