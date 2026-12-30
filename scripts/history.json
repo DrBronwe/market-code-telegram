@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-11-13",
-    "headline": "Treasury Yields Hit 5% Amid Nvidia Turmoil and Market Stress",
-    "image_subject": "Plain gold bars with blank unmarked surfaces, the United States Department of the Treasury building facade alongside a digital stock market volatility chart, and a single horizontal sideways-pointing arrow indicating mixed market conditions.",
-    "link": "https://www.fool.com/coverage/stock-market-today/2026/11/13/stock-market-midday-nov-13-nasdaq-plunges-as-nvidia-turmoil-deepens-and-treasury-yields-hit-5/?.tsrc=rss",
-    "alert": true
-  },
-  {
-    "date": "2026-11-13",
     "headline": "Strong Dollar and Rate Hike Expectations Pressure Gold Prices",
     "image_subject": "Plain gold bars with blank unmarked surfaces, a United States dollar banknote alongside a single downward-pointing arrow indicating bearish market pressure.",
     "link": "https://finance.yahoo.com/markets/commodities/articles/strong-dollar-rate-hike-bets-213244314.html?.tsrc=rss",
@@ -837,6 +830,13 @@
     "headline": "US Defends Cuba Strike at Emergency UN Meeting",
     "image_subject": "Plain gold bars with blank unmarked surfaces set beside a formal United Nations assembly podium and diplomatic seating benches, accompanied by a single horizontal sideways-pointing arrow indicating mixed market impact.",
     "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+    "alert": true
+  },
+  {
+    "date": "2026-12-30",
+    "headline": "Dollar Hits 1.75-Year High as Yields Weigh on Gold",
+    "image_subject": "Plain gold bars with blank unmarked surfaces placed beside an illuminated foreign exchange rate electronic board showing currency symbols, with a single downward-pointing arrow indicating bearish market pressure.",
+    "link": "https://www.barchart.com/story/news/9469953/weak-stocks-and-higher-bond-yields-boost-the-dollar-and-weigh-on-gold?.tsrc=rss",
     "alert": true
   }
 ]
