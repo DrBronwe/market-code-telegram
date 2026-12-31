@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-11-17",
-    "headline": "St. Louis Fed's Musalem Warns of Potential Rate Hikes",
-    "image_subject": "Plain gold bars with blank unmarked surfaces, the Federal Reserve building facade alongside a United States dollar banknote and a single downward-pointing arrow indicating bearish market pressure.",
-    "link": "https://www.cnbc.com/2026/11/17/alberto-musalem-fed-interest-rates.html",
-    "alert": true
-  },
-  {
     "date": "2026-11-18",
     "headline": "Gold Falls Below $3,800 Approaching 14-Month Lows",
     "image_subject": "Plain gold bars with blank unmarked surfaces, a heavy steel bank vault door standing slightly ajar, and a single downward-pointing arrow indicating bearish market pressure.",
@@ -837,6 +830,13 @@
     "headline": "Tanzania Central Bank Plans Regulated Retail Gold Trading Framework",
     "image_subject": "Plain gold bars with blank unmarked surfaces positioned beside a secure commercial bank vault door and a modern architectural institutional gateway, accompanied by a single upward-pointing arrow indicating bullish structural demand.",
     "link": "http://www.intellinews.com/tanzania-central-bank-explores-regulated-retail-gold-market/?.tsrc=rss",
+    "alert": false
+  },
+  {
+    "date": "2026-12-31",
+    "headline": "China Factory Activity Contracts as Non-Manufacturing PMI Hits 50",
+    "image_subject": "Plain gold bars with blank unmarked surfaces set beside an industrial manufacturing facility silhouette and commercial cargo shipping cranes, accompanied by a single horizontal sideways-pointing arrow.",
+    "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
     "alert": false
   }
 ]
