@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-11-17",
-    "headline": "Fed Rate Hike Bets Hit Gold, Bitcoin, and Stocks",
-    "image_subject": "Plain gold bars with blank unmarked surfaces, the Federal Reserve building facade alongside a digital cryptocurrency token graphic and a single downward-pointing arrow indicating bearish market pressure.",
-    "link": "https://beincrypto.com/crypto-crash-fed-rate-hike-bets/?.tsrc=rss",
-    "alert": true
-  },
-  {
-    "date": "2026-11-17",
     "headline": "Gold Rebounds Toward $3,900 Amid Precious Metals Recovery",
     "image_subject": "Plain gold bars with blank unmarked surfaces, the Federal Reserve building facade alongside a United States dollar banknote and a single upward-pointing arrow indicating bullish market momentum.",
     "link": "https://finance.yahoo.com/markets/commodities/articles/gold-hovers-near-14-month-020906633.html?.tsrc=rss",
@@ -837,6 +830,13 @@
     "headline": "Gold Breaks Below $3,600 as Dollar and Fed Expectations Weigh",
     "image_subject": "Plain gold bars with blank unmarked surfaces set beside an antique financial pressure gauge and a heavy maritime anchor, accompanied by a single downward-pointing arrow.",
     "link": "https://finance.yahoo.com/personal-finance/investing/article/gold-price-today-wednesday-december-30-2026-gold-prices-dip-below-3600-on-strong-dollar-fed-expectations-144026133.html?.tsrc=rss",
+    "alert": true
+  },
+  {
+    "date": "2026-12-31",
+    "headline": "Gold Faces Biggest Annual Decline Since 2013 Amid Hawkish Fed",
+    "image_subject": "Plain gold bars with blank unmarked surfaces set beside a vintage mechanical flip calendar and an antique hourglass, accompanied by a single downward-pointing arrow indicating bearish market pressure.",
+    "link": "https://finance.yahoo.com/markets/commodities/articles/gold-heads-4th-monthly-loss-023556242.html?.tsrc=rss",
     "alert": true
   }
 ]

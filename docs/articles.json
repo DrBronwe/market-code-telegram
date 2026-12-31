@@ -1,5 +1,16 @@
 [
   {
+    "slug": "2026-12-31-gold-faces-biggest-annual-decline-since-2013-amid-hawkish-fed",
+    "date": "2026-12-31",
+    "headline": "Gold Faces Biggest Annual Decline Since 2013 Amid Hawkish Fed",
+    "teaser": "Gold traded little changed following three losing sessions, heading toward a fourth monthly decline and its steepest annual drop since 2013. Expectations of higher U.S. interest rates and a firm dollar continue to weigh heavily on bullion performance.",
+    "headline_km": "មាសប្រឈមនឹងការធ្លាក់ចុះប្រចាំឆ្នាំខ្លាំងបំផុតគិតចាប់តាំងពីឆ្នាំ 2013",
+    "teaser_km": "តម្លៃមាសបានប្រែប្រួលតិចតួចបន្ទាប់ពីធ្លាក់ចុះ 3 ថ្ងៃជាប់គ្នា ដោយកំពុងឆ្ពោះទៅរកការធ្លាក់ចុះប្រចាំខែជាលើកទី 4 និងការធ្លាក់ចុះប្រចាំឆ្នាំខ្លាំងបំផុតគិតចាប់តាំងពីឆ្នាំ 2013។ ការរំពឹងទុកលើការដំឡើងអត្រាការប្រាក់នៅអាមេរិក និងភាពរឹងមាំនៃប្រាក់ដុល្លារបន្តដាក់សម្ពាធលើលោហៈធាតុមានតម្លៃនេះ។",
+    "impact": "bearish",
+    "source_name": "Yahoo! Finance: GC=F News",
+    "source_url": "https://finance.yahoo.com/markets/commodities/articles/gold-heads-4th-monthly-loss-023556242.html?.tsrc=rss"
+  },
+  {
     "slug": "2026-12-30-gold-breaks-below-3-600-as-dollar-and-fed-expectations-weigh",
     "date": "2026-12-30",
     "headline": "Gold Breaks Below $3,600 as Dollar and Fed Expectations Weigh",
@@ -2187,16 +2198,5 @@
     "impact": "bearish",
     "source_name": "Yahoo! Finance: GC=F News",
     "source_url": "https://finance.yahoo.com/markets/commodities/articles/gold-falls-near-4-115-013120980.html?.tsrc=rss"
-  },
-  {
-    "slug": "2026-10-22-us-orders-saudi-diplomat-evacuation-as-middle-east-attacks-escalate",
-    "date": "2026-10-22",
-    "headline": "US Orders Saudi Diplomat Evacuation as Middle East Attacks Escalate",
-    "teaser": "The United States has ordered some diplomats to depart Saudi Arabia following lethal strikes on an airport and an oil field. Heightened geopolitical instability and threats to energy infrastructure typically stimulate safe-haven interest in gold.",
-    "headline_km": "សហរដ្ឋអាមេរិកបង្គាប់ឱ្យអ្នកការទូតចាកចេញពីអារ៉ាប៊ីសាអ៊ូឌីត ស្របពេលការវាយប្រហារកើនឡើង",
-    "teaser_km": "អាមេរិកបានបង្គាប់ឱ្យអ្នកការទូតមួយចំនួនចាកចេញពីអារ៉ាប៊ីសាអ៊ូឌីត ក្រោយការវាយប្រហារលើព្រលានយន្តហោះនិងទីតាំងប្រេង។ ភាពតានតឹងផ្នែកសន្តិសុខនេះអាចជួយបង្កើនតម្រូវការទិញមាសទុកជាទ្រព្យសុវត្ថិភាព។",
-    "impact": "bullish",
-    "source_name": "BBC News",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6x2vpk93770o?at_medium=RSS&at_campaign=rss"
   }
 ]
