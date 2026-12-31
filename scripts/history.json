@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-11-18",
-    "headline": "Gold Falls Below $3,800 Approaching 14-Month Lows",
-    "image_subject": "Plain gold bars with blank unmarked surfaces, a heavy steel bank vault door standing slightly ajar, and a single downward-pointing arrow indicating bearish market pressure.",
-    "link": "https://finance.yahoo.com/markets/commodities/articles/gold-falls-toward-3-800-014150756.html?.tsrc=rss",
-    "alert": true
-  },
-  {
-    "date": "2026-11-18",
     "headline": "Gold Slides Below $3,800 on Fed Hike Bets and Strong Dollar",
     "image_subject": "Plain gold bars with blank unmarked surfaces, the Federal Reserve building facade alongside a United States dollar banknote, and a single downward-pointing arrow indicating bearish market pressure.",
     "link": "https://247wallst.com/investing/2026/11/18/gold-is-at-a-14-month-low-as-traders-bet-on-more-fed-hikes/?.tsrc=rss",
@@ -837,6 +830,13 @@
     "headline": "China Factory Activity Contracts as Non-Manufacturing PMI Hits 50",
     "image_subject": "Plain gold bars with blank unmarked surfaces set beside an industrial manufacturing facility silhouette and commercial cargo shipping cranes, accompanied by a single horizontal sideways-pointing arrow.",
     "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+    "alert": false
+  },
+  {
+    "date": "2026-12-31",
+    "headline": "Russia-Ukraine Truce and Prisoner Swap Spark Mixed Gold Sentiment",
+    "image_subject": "Plain gold bars with blank unmarked surfaces set beside a steel exchange gate, barbed wire fencing, and an olive branch symbol, accompanied by a single horizontal sideways-pointing arrow indicating mixed market sentiment.",
+    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
     "alert": false
   }
 ]

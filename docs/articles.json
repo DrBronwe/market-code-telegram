@@ -1,5 +1,16 @@
 [
   {
+    "slug": "2026-12-31-russia-ukraine-truce-and-prisoner-swap-spark-mixed-gold-sentiment",
+    "date": "2026-12-31",
+    "headline": "Russia-Ukraine Truce and Prisoner Swap Spark Mixed Gold Sentiment",
+    "teaser": "រុស្ស៊ី និងអ៊ុយក្រែនបានដោះដូរអ្នកទោសរាប់រយនាក់ ខណៈបទឈប់បាញ់រយៈពេល 48 ម៉ោងបន្តរក្សាបានភាគច្រើន។ ការប្រែប្រួលនៃភាពតានតឹងភូមិសាស្ត្រនយោបាយជះឥទ្ធិពលផ្ទាល់ដល់តម្រូវការទិញមាស (XAU/USD) ធ្វើជាទ្រព្យសុវត្ថិភាព។",
+    "headline_km": "បទឈប់បាញ់រុស្ស៊ី-អ៊ុយក្រែន និងការដោះដូរអ្នកទោសជះឥទ្ធិពលចម្រុះលើមាស",
+    "teaser_km": "",
+    "impact": "mixed",
+    "source_name": "BBC News",
+    "source_url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+  },
+  {
     "slug": "2026-12-31-china-factory-activity-contracts-as-non-manufacturing-pmi-hits-50",
     "date": "2026-12-31",
     "headline": "China Factory Activity Contracts as Non-Manufacturing PMI Hits 50",
@@ -2187,16 +2198,5 @@
     "impact": "bearish",
     "source_name": "Yahoo! Finance: GC=F News",
     "source_url": "https://finance.yahoo.com/markets/commodities/articles/gold-hits-3-mth-low-022145269.html?.tsrc=rss"
-  },
-  {
-    "slug": "2026-10-22-us-jobless-claims-fall-to-194-000-near-multi-decade-lows",
-    "date": "2026-10-22",
-    "headline": "US Jobless Claims Fall to 194,000, Near Multi-Decade Lows",
-    "teaser": "US initial unemployment claims dropped to a seasonally adjusted 194,000, remaining near levels unseen since the 1960s. A resilient labor market supports the US dollar and bond yields, creating downward pressure on gold.",
-    "headline_km": "ពាក្យស្នើសុំប្រាក់ឧបត្ថម្ភអ្នកអត់ការងារធ្វើនៅអាមេរិកធ្លាក់ចុះដល់ 194,000 ជិតកម្រិតទាបបំផុតជាប្រវត្តិសាស្ត្រ",
-    "teaser_km": "ពាក្យស្នើសុំប្រាក់ឧបត្ថម្ភអ្នកអត់ការងារធ្វើដំបូងនៅសហរដ្ឋអាមេរិកបានធ្លាក់ចុះមកត្រឹម 194,000 នាក់ ដោយស្ថិតនៅជិតកម្រិតទាបបំផុតមិនធ្លាប់មានតាំងពីទសវត្សរ៍ឆ្នាំ 1960។ ភាពរឹងមាំនៃទីផ្សារការងារនេះគាំទ្រដល់ប្រាក់ដុល្លារអាមេរិក និងផលប័ត្រប័ណ្ណបំណុល ដែលដាក់សម្ពាធធ្លាក់ចុះលើតម្លៃមាស។",
-    "impact": "bearish",
-    "source_name": "Economy",
-    "source_url": "https://www.cnbc.com/2026/10/22/jobless-claims-record-low-weekly.html"
   }
 ]
