@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-11-18",
-    "headline": "Gold Slides Below $3,800 on Fed Hike Bets and Strong Dollar",
-    "image_subject": "Plain gold bars with blank unmarked surfaces, the Federal Reserve building facade alongside a United States dollar banknote, and a single downward-pointing arrow indicating bearish market pressure.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/newmont-stocks-fall-5-13-170805714.html?.tsrc=rss",
-    "alert": true
-  },
-  {
     "date": "2026-11-19",
     "headline": "Gold Plunges to 14-Month Low Amid Hawkish Fed Expectations",
     "image_subject": "Plain gold bars with blank unmarked surfaces, the Federal Reserve building facade alongside a United States dollar banknote, and a single downward-pointing arrow indicating bearish market pressure.",
@@ -837,6 +830,13 @@
     "headline": "Trump Raises US Auto Tariffs on Canada Amid Escalation",
     "image_subject": "Plain gold bars with blank unmarked surfaces set beside an automotive assembly line robotic arm and a border customs barrier gate, accompanied by a single horizontal sideways-pointing arrow.",
     "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+    "alert": true
+  },
+  {
+    "date": "2027-01-01",
+    "headline": "UBS Reiterates $5,000 Gold Target and Forecasts Precious Metals Recovery",
+    "image_subject": "Plain gold bars with blank unmarked surfaces set beside an upscale investment banking financial chart display showing an upward trend line, accompanied by a single upward-pointing arrow indicating bullish market potential.",
+    "link": "https://investorshub.advfn.com/market-news/article/42246/ubs-maintains-5000-gold-price-target-for-end-2027-and-forecasts-silver-at-90-as-precious-metals-recovery-expected?.tsrc=rss",
     "alert": true
   }
 ]
