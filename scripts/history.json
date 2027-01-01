@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-11-19",
-    "headline": "Waller Signals Fed May Need Half-Point Rate Hike Shock",
-    "image_subject": "Plain gold bars with blank unmarked surfaces, an empty wooden speaker podium bearing a press microphone inside an official institution hall, and a single downward-pointing arrow indicating bearish market pressure.",
-    "link": "https://www.cnbc.com/2026/11/18/federal-reserve-governor-christopher-waller.html",
-    "alert": true
-  },
-  {
-    "date": "2026-11-19",
     "headline": "Fed Minutes Signal Potential Rate Hikes Over Inflation Concerns",
     "image_subject": "Plain gold bars with blank unmarked surfaces resting beside a formal wooden conference table with official document folders and a single downward-pointing arrow indicating bearish market pressure.",
     "link": "https://www.cnbc.com/2026/11/18/fed-minutes-october-2026.html",
@@ -838,5 +831,12 @@
     "image_subject": "Plain gold bars with blank unmarked surfaces set beside a fortified diplomatic embassy building facade with a secure entrance gate, accompanied by a single horizontal sideways-pointing arrow indicating mixed market sentiment.",
     "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
     "alert": true
+  },
+  {
+    "date": "2027-01-01",
+    "headline": "Crypto Whale Buys $4 Million in Tokenized Gold for 2027",
+    "image_subject": "Plain gold bars with blank unmarked surfaces set beside a glowing digital blockchain ledger graphic and a secure cryptographic token icon, accompanied by a single horizontal sideways-pointing arrow indicating neutral market impact.",
+    "link": "https://finance.yahoo.com/markets/crypto/articles/mysterious-crypto-whale-scoops-4-104504508.html?.tsrc=rss",
+    "alert": false
   }
 ]
